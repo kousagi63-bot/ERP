@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Console | Stackly ERP</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-body">
+        <!-- SIDEBAR -->
+        <aside class="dash-sidebar" id="dashSidebar" style="background: linear-gradient(180deg, #1a0000, #0d0000);">
+            <div class="dash-sidebar-logo">
+                <a href="index.html">
+                    <svg class="logo-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#lg3)" stroke-width="2.5">
+                        <defs><linearGradient id="lg3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#e74c3c"/><stop offset="100%" stop-color="#c0392b"/></linearGradient></defs>
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/>
+                    </svg>
+                    <span class="logo-text">Stackly <span class="logo-accent" style="color:#e74c3c;">Admin</span></span>
+                </a>
+                <span class="dash-sidebar-close" onclick="toggleSidebar()"><i class="fa-solid fa-xmark"></i></span>
+            </div>
+
+            <nav class="dash-sidebar-nav">
+                <div class="dash-sidebar-section">
+                    <div class="dash-sidebar-label">Control Panel</div>
+                    <a class="dash-nav-link active" data-section="overview" onclick="showSection('overview')"><i class="fa-solid fa-grid-2"></i> Overview</a>
+                    <a class="dash-nav-link" data-section="users" onclick="showSection('users')"><i class="fa-solid fa-users"></i> User Management <span class="nav-badge">4</span></a>
+                    <a class="dash-nav-link" data-section="roles" onclick="showSection('roles')"><i class="fa-solid fa-user-shield"></i> Roles & Permissions</a>
+                    <a class="dash-nav-link" data-section="modules" onclick="showSection('modules')"><i class="fa-solid fa-puzzle-piece"></i> Module Config</a>
+                </div>
+
+                <div class="dash-sidebar-section">
+                    <div class="dash-sidebar-label">System</div>
+                    <a class="dash-nav-link" data-section="analytics" onclick="showSection('analytics')"><i class="fa-solid fa-chart-line"></i> Analytics</a>
+                    <a class="dash-nav-link" data-section="security" onclick="showSection('security')"><i class="fa-solid fa-shield-halved"></i> Security</a>
+                    <a class="dash-nav-link" data-section="logs" onclick="showSection('logs')"><i class="fa-solid fa-scroll"></i> Audit Logs <span class="nav-badge">12</span></a>
+                    <a class="dash-nav-link" data-section="integrations" onclick="showSection('integrations')"><i class="fa-solid fa-plug"></i> Integrations</a>
+                </div>
+
+                <div class="dash-sidebar-section">
+                    <div class="dash-sidebar-label">Administration</div>
+                    <a class="dash-nav-link" data-section="billing" onclick="showSection('billing')"><i class="fa-solid fa-credit-card"></i> Billing</a>
+                    <a class="dash-nav-link" data-section="backups" onclick="showSection('backups')"><i class="fa-solid fa-cloud-arrow-up"></i> Backups</a>
+                    <a class="dash-nav-link" data-section="settings" onclick="showSection('settings')"><i class="fa-solid fa-sliders"></i> System Settings</a>
+                </div>
+            </nav>
+
+            <div class="dash-sidebar-footer">
+                <div class="dash-sidebar-user">
+                    <div class="dash-user-avatar red">SA</div>
+                    <div class="dash-user-info">
+                        <div class="dash-user-name">Super Admin</div>
+                        <div class="dash-user-role">System Administrator</div>
+                    </div>
+                </div>
+                <a class="dash-logout-btn" href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Sign Out</a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="dash-main">
+            <div class="dash-topbar">
+                <div class="dash-topbar-left">
+                    <span class="dash-menu-toggle" onclick="toggleSidebar()"><i class="fa-solid fa-bars"></i></span>
+                    <h1 id="pageTitle">Overview</h1>
+                </div>
+                <div class="dash-topbar-right">
+                    <a href="404.html" class="dash-topbar-icon"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="404.html" class="dash-topbar-icon"><i class="fa-solid fa-bell"></i><span class="notif-dot"></span></a>
+                </div>
+            </div>
+
+            <div class="dash-content">
+                <!-- OVERVIEW -->
+                <div class="dash-section active" id="sec-overview">
+                    <div class="dash-stats-grid" data-aos="fade-up">
+                        <div class="dash-stat-card">
+                            <div class="dash-stat-icon purple"><i class="fa-solid fa-users"></i></div>
+                            <div><div class="dash-stat-num">247</div><div class="dash-stat-lbl">Total Users</div><div class="dash-stat-change up">+12 this month</div></div>
+                        </div>
+                        <div class="dash-stat-card">
+                            <div class="dash-stat-icon blue"><i class="fa-solid fa-puzzle-piece"></i></div>
+                            <div><div class="dash-stat-num">18</div><div class="dash-stat-lbl">Active Modules</div><div class="dash-stat-change up">All operational</div></div>
+                        </div>
+                        <div class="dash-stat-card">
+                            <div class="dash-stat-icon green"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div><div class="dash-stat-num">99.9%</div><div class="dash-stat-lbl">System Uptime</div><div class="dash-stat-change up">Last 30 days</div></div>
+                        </div>
+                        <div class="dash-stat-card">
+                            <div class="dash-stat-icon red"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                            <div><div class="dash-stat-num">3</div><div class="dash-stat-lbl">Security Alerts</div><div class="dash-stat-change down">Review needed</div></div>
+                        </div>
+                    </div>
+
+                    <div class="dash-grid-3">
+                        <div class="dash-card">
+                            <div class="dash-card-header"><h3>Recent System Activity</h3><a href="404.html">View All Logs</a></div>
+                            <div class="dash-card-body">
+                                <ul class="dash-activity-list">
+                                    <li class="dash-activity-item"><div class="dash-activity-dot purple"></div><div><div class="dash-activity-text"><strong>New user registered</strong> — emma.wilson@corp.com assigned "Viewer" role</div><div class="dash-activity-time">5 minutes ago</div></div></li>
+                                    <li class="dash-activity-item"><div class="dash-activity-dot blue"></div><div><div class="dash-activity-text"><strong>Module deployed</strong> — CRM v3.2.1 pushed to production</div><div class="dash-activity-time">1 hour ago</div></div></li>
+                                    <li class="dash-activity-item"><div class="dash-activity-dot green"></div><div><div class="dash-activity-text"><strong>Backup completed</strong> — Full system backup stored in us-east-1</div><div class="dash-activity-time">3 hours ago</div></div></li>
+                                    <li class="dash-activity-item"><div class="dash-activity-dot orange"></div><div><div class="dash-activity-text"><strong>Security alert</strong> — 3 failed login attempts from IP 203.0.113.42</div><div class="dash-activity-time">Yesterday</div></div></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="dash-card">
+                            <div class="dash-card-header"><h3>Quick Actions</h3></div>
+                            <div class="dash-card-body">
+                                <div class="dash-quick-actions">
+                                    <span class="dash-quick-action" style="pointer-events:none;opacity:.5;cursor:default;"><i class="fa-solid fa-user-plus"></i><span>Add User</span></span>
+                                    <span class="dash-quick-action" style="pointer-events:none;opacity:.5;cursor:default;"><i class="fa-solid fa-cloud-arrow-up"></i><span>New Backup</span></span>
+                                    <span class="dash-quick-action" style="pointer-events:none;opacity:.5;cursor:default;"><i class="fa-solid fa-scroll"></i><span>View Logs</span></span>
+                                    <span class="dash-quick-action" style="pointer-events:none;opacity:.5;cursor:default;"><i class="fa-solid fa-shield-halved"></i><span>Security Scan</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- USER MANAGEMENT -->
+                <div class="dash-section" id="sec-users" style="display:none;">
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>All Users</h3><a href="404.html">+ Add User</a></div>
+                        <div class="dash-card-body">
+                            <table class="dash-table">
+                                <thead><tr><th>User</th><th>Role</th><th>Department</th><th>Status</th><th>Last Active</th></tr></thead>
+                                <tbody>
+                                    <tr><td><strong>Jane Doe</strong><br><span style="font-size:12px; color:#aaa;">jane.doe@company.com</span></td><td>Finance Manager</td><td>Finance</td><td><span class="status-badge active">Active</span></td><td>Just now</td></tr>
+                                    <tr><td><strong>Mark Reynolds</strong><br><span style="font-size:12px; color:#aaa;">mark.r@company.com</span></td><td>Procurement Lead</td><td>Procurement</td><td><span class="status-badge active">Active</span></td><td>10 min ago</td></tr>
+                                    <tr><td><strong>Sarah Chen</strong><br><span style="font-size:12px; color:#aaa;">sarah.c@company.com</span></td><td>HR Specialist</td><td>Human Resources</td><td><span class="status-badge active">Active</span></td><td>1 hour ago</td></tr>
+                                    <tr><td><strong>Alex Morgan</strong><br><span style="font-size:12px; color:#aaa;">alex.m@company.com</span></td><td>Sales Executive</td><td>Sales</td><td><span class="status-badge pending">Pending Activation</span></td><td>Never</td></tr>
+                                    <tr><td><strong>James Liu</strong><br><span style="font-size:12px; color:#aaa;">james.l@company.com</span></td><td>Viewer</td><td>Operations</td><td><span class="status-badge active">Active</span></td><td>Yesterday</td></tr>
+                                    <tr><td><strong>Emily Watson</strong><br><span style="font-size:12px; color:#aaa;">emily.w@company.com</span></td><td>Viewer</td><td>Marketing</td><td><span class="status-badge inactive">Suspended</span></td><td>Jul 10</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ROLES & PERMISSIONS -->
+                <div class="dash-section" id="sec-roles" style="display:none;">
+                    <div class="dash-grid-2">
+                        <div class="dash-card">
+                            <div class="dash-card-header"><h3>Roles</h3><a href="404.html">+ New Role</a></div>
+                            <div class="dash-card-body">
+                                <table class="dash-table">
+                                    <thead><tr><th>Role</th><th>Users</th><th>Permissions</th></tr></thead>
+                                    <tbody>
+                                        <tr><td><strong>Admin</strong></td><td>2</td><td>Full Access</td></tr>
+                                        <tr><td><strong>Finance Manager</strong></td><td>4</td><td>Finance + Reports</td></tr>
+                                        <tr><td><strong>HR Specialist</strong></td><td>3</td><td>HR + Payroll</td></tr>
+                                        <tr><td><strong>Procurement Lead</strong></td><td>2</td><td>Supply Chain</td></tr>
+                                        <tr><td><strong>Sales Executive</strong></td><td>6</td><td>CRM + Invoicing</td></tr>
+                                        <tr><td><strong>Viewer</strong></td><td>230</td><td>Read Only</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="dash-card">
+                            <div class="dash-card-header"><h3>Permission Matrix</h3></div>
+                            <div class="dash-card-body">
+                                <ul class="dash-activity-list">
+                                    <li class="dash-activity-item"><div class="dash-activity-dot green"></div><div><div class="dash-activity-text"><strong>Finance Module</strong> — Admin, Finance Manager</div></div></li>
+                                    <li class="dash-activity-item"><div class="dash-activity-dot blue"></div><div><div class="dash-activity-text"><strong>HR Module</strong> — Admin, HR Specialist</div></div></li>
+                                    <li class="dash-activity-item"><div class="dash-activity-dot purple"></div><div><div class="dash-activity-text"><strong>CRM Module</strong> — Admin, Sales Executive</div></div></li>
+                                    <li class="dash-activity-item"><div class="dash-activity-dot orange"></div><div><div class="dash-activity-text"><strong>System Settings</strong> — Admin only</div></div></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MODULE CONFIG -->
+                <div class="dash-section" id="sec-modules" style="display:none;">
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Module Configuration</h3></div>
+                        <div class="dash-card-body">
+                            <table class="dash-table">
+                                <thead><tr><th>Module</th><th>Version</th><th>Status</th><th>Last Updated</th><th>Actions</th></tr></thead>
+                                <tbody>
+                                    <tr><td><strong>Financial Management</strong></td><td>4.1.2</td><td><span class="status-badge active">Running</span></td><td>Jul 20, 2026</td><td><a href="404.html" style="color:var(--primary); font-size:13px;">Configure</a></td></tr>
+                                    <tr><td><strong>Human Resources</strong></td><td>3.8.0</td><td><span class="status-badge active">Running</span></td><td>Jul 18, 2026</td><td><a href="404.html" style="color:var(--primary); font-size:13px;">Configure</a></td></tr>
+                                    <tr><td><strong>CRM</strong></td><td>3.2.1</td><td><span class="status-badge active">Running</span></td><td>Today</td><td><a href="404.html" style="color:var(--primary); font-size:13px;">Configure</a></td></tr>
+                                    <tr><td><strong>Supply Chain</strong></td><td>2.9.4</td><td><span class="status-badge active">Running</span></td><td>Jul 15, 2026</td><td><a href="404.html" style="color:var(--primary); font-size:13px;">Configure</a></td></tr>
+                                    <tr><td><strong>Analytics Engine</strong></td><td>2.1.0</td><td><span class="status-badge pending">Update Available</span></td><td>Jul 10, 2026</td><td><a href="404.html" style="color:var(--primary); font-size:13px;">Update</a></td></tr>
+                                    <tr><td><strong>Reporting</strong></td><td>1.5.3</td><td><span class="status-badge active">Running</span></td><td>Jul 12, 2026</td><td><a href="404.html" style="color:var(--primary); font-size:13px;">Configure</a></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ANALYTICS -->
+                <div class="dash-section" id="sec-analytics" style="display:none;">
+                    <div class="dash-stats-grid">
+                        <div class="dash-stat-card"><div class="dash-stat-icon purple"><i class="fa-solid fa-chart-line"></i></div><div><div class="dash-stat-num">1,428</div><div class="dash-stat-lbl">Logins This Month</div><div class="dash-stat-change up">+18% vs last month</div></div></div>
+                        <div class="dash-stat-card"><div class="dash-stat-icon blue"><i class="fa-solid fa-clock-rotate-left"></i></div><div><div class="dash-stat-num">14m</div><div class="dash-stat-lbl">Avg. Session Time</div><div class="dash-stat-change up">+2 min</div></div></div>
+                        <div class="dash-stat-card"><div class="dash-stat-icon green"><i class="fa-solid fa-bolt"></i></div><div><div class="dash-stat-num">34ms</div><div class="dash-stat-lbl">Avg. API Response</div><div class="dash-stat-change up">Faster</div></div></div>
+                        <div class="dash-stat-card"><div class="dash-stat-icon orange"><i class="fa-solid fa-database"></i></div><div><div class="dash-stat-num">847 GB</div><div class="dash-stat-lbl">Total Storage Used</div><div class="dash-stat-change down">+32 GB</div></div></div>
+                    </div>
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Most Used Modules</h3></div>
+                        <div class="dash-card-body">
+                            <table class="dash-table">
+                                <thead><tr><th>Module</th><th>Daily Active Users</th><th>Avg. Time/Session</th><th>API Calls/Day</th></tr></thead>
+                                <tbody>
+                                    <tr><td><strong>CRM</strong></td><td>89</td><td>22 min</td><td>12,400</td></tr>
+                                    <tr><td><strong>Finance</strong></td><td>67</td><td>35 min</td><td>8,200</td></tr>
+                                    <tr><td><strong>HR</strong></td><td>45</td><td>15 min</td><td>3,100</td></tr>
+                                    <tr><td><strong>Supply Chain</strong></td><td>34</td><td>28 min</td><td>6,700</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECURITY -->
+                <div class="dash-section" id="sec-security" style="display:none;">
+                    <div class="dash-stats-grid">
+                        <div class="dash-stat-card"><div class="dash-stat-icon green"><i class="fa-solid fa-shield-halved"></i></div><div><div class="dash-stat-num">Active</div><div class="dash-stat-lbl">Firewall Status</div></div></div>
+                        <div class="dash-stat-card"><div class="dash-stat-icon red"><i class="fa-solid fa-ban"></i></div><div><div class="dash-stat-num">847</div><div class="dash-stat-lbl">Blocked Threats (30d)</div></div></div>
+                        <div class="dash-stat-card"><div class="dash-stat-icon orange"><i class="fa-solid fa-key"></i></div><div><div class="dash-stat-num">23</div><div class="dash-stat-lbl">Failed Logins (24h)</div></div></div>
+                        <div class="dash-stat-card"><div class="dash-stat-icon blue"><i class="fa-solid fa-lock"></i></div><div><div class="dash-stat-num">100%</div><div class="dash-stat-lbl">2FA Adoption</div></div></div>
+                    </div>
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Security Alerts</h3></div>
+                        <div class="dash-card-body">
+                            <ul class="dash-activity-list">
+                                <li class="dash-activity-item"><div class="dash-activity-dot orange"></div><div><div class="dash-activity-text"><strong>Brute force attempt</strong> — 15 failed logins from IP 203.0.113.42 (auto-blocked)</div><div class="dash-activity-time">2 hours ago</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot purple"></div><div><div class="dash-activity-text"><strong>New device login</strong> — Admin account accessed from Chrome/macOS (London, UK)</div><div class="dash-activity-time">Yesterday</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot blue"></div><div><div class="dash-activity-text"><strong>SSL certificate renewal</strong> — auto renewed, valid until Jan 2027</div><div class="dash-activity-time">3 days ago</div></div></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AUDIT LOGS -->
+                <div class="dash-section" id="sec-logs" style="display:none;">
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Audit Trail</h3><a href="404.html">Export CSV</a></div>
+                        <div class="dash-card-body">
+                            <table class="dash-table">
+                                <thead><tr><th>Timestamp</th><th>User</th><th>Action</th><th>Module</th><th>IP Address</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Jul 22, 14:32</td><td><strong>jane.doe</strong></td><td>Approved invoice #2847</td><td>Finance</td><td>192.168.1.10</td></tr>
+                                    <tr><td>Jul 22, 14:15</td><td><strong>mark.r</strong></td><td>Created PO #4521</td><td>Procurement</td><td>192.168.1.22</td></tr>
+                                    <tr><td>Jul 22, 13:50</td><td><strong>admin</strong></td><td>Deployed CRM v3.2.1</td><td>System</td><td>10.0.0.1</td></tr>
+                                    <tr><td>Jul 22, 13:20</td><td><strong>sarah.c</strong></td><td>Updated employee record #187</td><td>HR</td><td>192.168.1.33</td></tr>
+                                    <tr><td>Jul 22, 12:45</td><td><strong>system</strong></td><td>Full backup completed</td><td>System</td><td>internal</td></tr>
+                                    <tr><td>Jul 22, 11:30</td><td><strong>james.l</strong></td><td>Downloaded Q2 report</td><td>Reports</td><td>192.168.1.45</td></tr>
+                                    <tr><td>Jul 22, 10:10</td><td><strong>admin</strong></td><td>Revoked access for emily.w</td><td>Security</td><td>10.0.0.1</td></tr>
+                                    <tr><td>Jul 21, 17:45</td><td><strong>alex.m</strong></td><td>Created lead record #992</td><td>CRM</td><td>192.168.1.58</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- INTEGRATIONS -->
+                <div class="dash-section" id="sec-integrations" style="display:none;">
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Active Integrations</h3></div>
+                        <div class="dash-card-body">
+                            <table class="dash-table">
+                                <thead><tr><th>Integration</th><th>Type</th><th>Status</th><th>Last Sync</th><th>Actions</th></tr></thead>
+                                <tbody>
+                                    <tr><td><strong>Stripe Payments</strong></td><td>Payment Gateway</td><td><span class="status-badge active">Connected</span></td><td>Live</td><td><a href="404.html" style="color:var(--primary); font-size:13px;">Configure</a></td></tr>
+                                    <tr><td><strong>Slack Notifications</strong></td><td>Messaging</td><td><span class="status-badge active">Connected</span></td><td>Live</td><td><a href="404.html" style="color:var(--primary); font-size:13px;">Configure</a></td></tr>
+                                    <tr><td><strong>QuickBooks Sync</strong></td><td>Accounting</td><td><span class="status-badge active">Connected</span></td><td>2h ago</td><td><a href="404.html" style="color:var(--primary); font-size:13px;">Configure</a></td></tr>
+                                    <tr><td><strong>Google Workspace</strong></td><td>Productivity</td><td><span class="status-badge active">Connected</span></td><td>Live</td><td><a href="404.html" style="color:var(--primary); font-size:13px;">Configure</a></td></tr>
+                                    <tr><td><strong>Twilio SMS</strong></td><td>Communication</td><td><span class="status-badge pending">Reconnect</span></td><td>3 days ago</td><td><a href="404.html" style="color:var(--primary); font-size:13px;">Reconnect</a></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BILLING -->
+                <div class="dash-section" id="sec-billing" style="display:none;">
+                    <div class="dash-stats-grid">
+                        <div class="dash-stat-card"><div class="dash-stat-icon purple"><i class="fa-solid fa-credit-card"></i></div><div><div class="dash-stat-num">$299</div><div class="dash-stat-lbl">Current Plan (Enterprise)</div></div></div>
+                        <div class="dash-stat-card"><div class="dash-stat-icon green"><i class="fa-solid fa-receipt"></i></div><div><div class="dash-stat-num">$3,588</div><div class="dash-stat-lbl">Annual Spend</div></div></div>
+                    </div>
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Billing History</h3></div>
+                        <div class="dash-card-body">
+                            <table class="dash-table">
+                                <thead><tr><th>Date</th><th>Description</th><th>Amount</th><th>Status</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Jul 1, 2026</td><td>Enterprise Plan — Monthly</td><td>$299</td><td><span class="status-badge active">Paid</span></td></tr>
+                                    <tr><td>Jun 1, 2026</td><td>Enterprise Plan — Monthly</td><td>$299</td><td><span class="status-badge active">Paid</span></td></tr>
+                                    <tr><td>May 1, 2026</td><td>Enterprise Plan — Monthly</td><td>$299</td><td><span class="status-badge active">Paid</span></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BACKUPS -->
+                <div class="dash-section" id="sec-backups" style="display:none;">
+                    <div class="dash-stats-grid">
+                        <div class="dash-stat-card"><div class="dash-stat-icon green"><i class="fa-solid fa-cloud-arrow-up"></i></div><div><div class="dash-stat-num">Today</div><div class="dash-stat-lbl">Last Backup</div></div></div>
+                        <div class="dash-stat-card"><div class="dash-stat-icon blue"><i class="fa-solid fa-hard-drive"></i></div><div><div class="dash-stat-num">124 GB</div><div class="dash-stat-lbl">Backup Size</div></div></div>
+                    </div>
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Backup History</h3><a href="404.html">+ Manual Backup</a></div>
+                        <div class="dash-card-body">
+                            <table class="dash-table">
+                                <thead><tr><th>Date</th><th>Type</th><th>Size</th><th>Location</th><th>Status</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Jul 22, 03:00</td><td>Full System</td><td>124 GB</td><td>us-east-1</td><td><span class="status-badge active">Success</span></td></tr>
+                                    <tr><td>Jul 21, 03:00</td><td>Full System</td><td>123 GB</td><td>us-east-1</td><td><span class="status-badge active">Success</span></td></tr>
+                                    <tr><td>Jul 20, 03:00</td><td>Full System</td><td>122 GB</td><td>us-east-1</td><td><span class="status-badge active">Success</span></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SYSTEM SETTINGS -->
+                <div class="dash-section" id="sec-settings" style="display:none;">
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>System Configuration</h3></div>
+                        <div class="dash-card-body">
+                            <ul class="dash-activity-list">
+                                <li class="dash-activity-item"><div class="dash-activity-dot blue"></div><div><div class="dash-activity-text"><strong>General</strong> — Company name, logo, timezone, and locale</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot green"></div><div><div class="dash-activity-text"><strong>Security Policies</strong> — Password requirements, session timeout, IP whitelist</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot purple"></div><div><div class="dash-activity-text"><strong>Email & SMTP</strong> — Outbound email server configuration</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot orange"></div><div><div class="dash-activity-text"><strong>Storage</strong> — S3 buckets, CDN, and file upload limits</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot blue"></div><div><div class="dash-activity-text"><strong>API Keys</strong> — Manage external API tokens and rate limits</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot green"></div><div><div class="dash-activity-text"><strong>Custom Domain</strong> — Configure your branded access URL</div></div></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="index.js"></script>
+    <script>
+        function toggleSidebar() {
+            document.getElementById('dashSidebar').classList.toggle('open');
+        }
+
+        function showSection(id) {
+            document.querySelectorAll('.dash-section').forEach(s => s.style.display = 'none');
+            document.querySelectorAll('.dash-nav-link').forEach(l => l.classList.remove('active'));
+
+            var sec = document.getElementById('sec-' + id);
+            if (sec) sec.style.display = 'block';
+
+            var nav = document.querySelector('.dash-nav-link[data-section="' + id + '"]');
+            if (nav) nav.classList.add('active');
+
+            var titles = {
+                overview: 'Admin Overview', users: 'User Management', roles: 'Roles & Permissions',
+                modules: 'Module Configuration', analytics: 'System Analytics',
+                security: 'Security Center', logs: 'Audit Logs', integrations: 'Integrations',
+                billing: 'Billing', backups: 'Backups & Recovery', settings: 'System Settings'
+            };
+            document.getElementById('pageTitle').textContent = titles[id] || 'Admin Console';
+
+            if (typeof AOS !== 'undefined') AOS.refresh();
+        }
+    </script>
+</body>
+</html>

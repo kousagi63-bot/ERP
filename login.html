@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Portal Login | Stackly ERP</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body style="background: #0b0214;">
+
+    <!--=========================================
+    LOGIN WRAPPER
+    ==========================================-->
+    <section class="login-section">
+        <a href="index.html" style="position: absolute; top: 20px; left: 20px; color: var(--white); text-decoration: none; font-size: 16px; font-weight: 600; display: flex; align-items: center; gap: 8px; z-index: 10; background: rgba(255,255,255,0.1); padding: 10px 20px; border-radius: 50px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); transition: all 0.3s ease;" onmouseover="this.style.background='rgba(255,255,255,0.2)'" onmouseout="this.style.background='rgba(255,255,255,0.1)'">
+            <i class="fa-solid fa-arrow-left"></i> Back to Home
+        </a>
+        <div class="login-bg" style="background: url('assets/login_bg.webp') no-repeat center center/cover;"></div>
+        
+        <div class="login-wrapper" data-aos="zoom-in">
+            <!-- Logo link home -->
+            <div style="display: flex; justify-content: center; margin-bottom: 30px;">
+                <a href="index.html" class="logo">
+                    <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+                </a>
+            </div>
+            
+            <!-- ROLE SELECTOR -->
+            <div id="role-selector">
+                <div class="login-role-divider"><span>Choose Your Dashboard</span></div>
+                
+                <div class="login-role-selector">
+                    <div class="login-role-card" id="select-user" onclick="showLoginForm('user')">
+                        <span class="login-role-badge">Standard</span>
+                        <div class="login-role-icon">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <h4>User Portal</h4>
+                        <p>Access your workspace, tasks, and reports</p>
+                    </div>
+                    
+                    <div class="login-role-card" id="select-admin" onclick="showLoginForm('admin')">
+                        <span class="login-role-badge">Admin</span>
+                        <div class="login-role-icon">
+                            <i class="fa-solid fa-user-shield"></i>
+                        </div>
+                        <h4>Admin Console</h4>
+                        <p>Manage users, settings, and system config</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- USER LOGIN FORM -->
+            <div class="login-box login-form-panel" id="user-login-panel">
+                <button class="login-back-btn" onclick="showRoleSelector()">
+                    <i class="fa-solid fa-arrow-left"></i> Back to selection
+                </button>
+                
+                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background: rgba(52, 152, 219, 0.2); display: flex; align-items: center; justify-content: center;">
+                        <i class="fa-solid fa-user" style="color: #5dade2; font-size: 18px;"></i>
+                    </div>
+                    <h2 style="text-align: left; margin-bottom: 0; font-size: 26px;">User Portal</h2>
+                </div>
+                <p class="login-subtitle">Sign in to access your dashboard and workspace</p>
+                
+                <form id="user-login-form">
+                    <div class="form-group">
+                        <label for="user-email">Work Email</label>
+                        <input type="email" id="user-email" class="form-control" placeholder="user@company.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="user-password">Password</label>
+                        <input type="password" id="user-password" class="form-control" placeholder="••••••••" required>
+                    </div>
+                    
+                    <div class="login-meta">
+                        <label>
+                            <input type="checkbox"> Remember Device
+                        </label>
+                        <a href="404.html">Forgot Password?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="border: none;">
+                        <i class="fa-solid fa-right-to-bracket"></i> Sign In to User Portal
+                    </button>
+                </form>
+                
+                <p class="login-footer-text">Need assistance? <a href="404.html">Contact IT Support</a></p>
+            </div>
+            
+            <!-- ADMIN LOGIN FORM -->
+            <div class="login-box login-form-panel" id="admin-login-panel">
+                <button class="login-back-btn" onclick="showRoleSelector()">
+                    <i class="fa-solid fa-arrow-left"></i> Back to selection
+                </button>
+                
+                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background: rgba(231, 76, 60, 0.2); display: flex; align-items: center; justify-content: center;">
+                        <i class="fa-solid fa-user-shield" style="color: #e74c3c; font-size: 18px;"></i>
+                    </div>
+                    <h2 style="text-align: left; margin-bottom: 0; font-size: 26px;">Admin Console</h2>
+                </div>
+                <p class="login-subtitle">Administrative access requires elevated credentials</p>
+                
+                <form id="admin-login-form">
+                    <div class="form-group">
+                        <label for="admin-email">Admin Email</label>
+                        <input type="email" id="admin-email" class="form-control" placeholder="admin@stacklyerp.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="admin-password">Password</label>
+                        <input type="password" id="admin-password" class="form-control" placeholder="••••••••" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="admin-code">Two-Factor Code</label>
+                        <input type="text" id="admin-code" class="form-control" placeholder="Enter 6-digit code" maxlength="6" required>
+                    </div>
+                    
+                    <div class="login-meta">
+                        <label>
+                            <input type="checkbox"> Remember this device
+                        </label>
+                        <a href="404.html">Forgot Password?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="border: none; background: linear-gradient(135deg, #c0392b, #e74c3c);">
+                        <i class="fa-solid fa-shield-halved"></i> Authenticate Admin Access
+                    </button>
+                </form>
+                
+                <p class="login-footer-text">Admin issues? <a href="404.html">Contact Security Team</a></p>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

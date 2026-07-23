@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly ERP | Enterprise Resource Planning Platform</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!--=========================================
+    HEADER
+    ==========================================-->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="modules.html">Modules</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="customers.html">Customers</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Buttons -->
+            <div class="header-btns">
+                <a href="login.html" class="login-icon-btn"><i class="fa-solid fa-right-to-bracket"></i></a>
+                <a href="login.html" class="login-btn">Login</a>
+            </div>
+
+            <!-- Hamburger -->
+            <div class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!--=========================================
+    MOBILE MENU
+    ==========================================-->
+    <div class="mobile-menu">
+        <div class="close-btn">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="modules.html">Modules</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="customers.html">Customers</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="mobile-login">Login</a>
+    </div>
+
+    <!--=========================================
+    HERO SECTION
+    ==========================================-->
+    <section class="hero">
+        <div class="hero-bg">
+            <video autoplay muted loop playsinline>
+                <source src="aboutt.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-glow one"></div>
+        <div class="hero-glow two"></div>
+        
+        <div class="container hero-content">
+            <div class="hero-left" data-aos="fade-right">
+                <span class="hero-tag">Automate • Integrate • Accelerate</span>
+                <h1>Next-Gen Cloud ERP for Agile Enterprise Operations</h1>
+                <p>Unify finance, HR, inventory, and customer relationships in a secure, interactive system designed to scale your operations effortlessly. Sync multiple departments on a unified cloud infrastructure with automated database updates.</p>
+                <div class="hero-buttons">
+                    <a href="404.html" class="btn-primary">Explore Modules</a>
+                    <a href="404.html" class="btn-outline">Request Demo</a>
+                </div>
+                <div class="hero-features">
+                    <div class="feat">
+                        <i class="fa-solid fa-cloud"></i>
+                        <span>100% Cloud Native</span>
+                    </div>
+                    <div class="feat">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Bank-Grade Security</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right" data-aos="fade-left">
+                <img src="assets/hero.webp" alt="Stackly ERP Dashboard Preview">
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    CORE VALUES SECTION
+    ==========================================-->
+    <section class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images" data-aos="fade-right">
+                    <div class="about-glow"></div>
+                    <img src="assets/about.webp" class="about-main-img" alt="Enterprise Team Collaboration">
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-tag">Empowering Business</span>
+                    <h2>A Single Pane of Glass For Your Entire Enterprise</h2>
+                    <p class="about-text">Stackly ERP integrates all business domains into a single cloud ecosystem, eliminating data silos and driving unified decision-making. Connect manufacturing, warehouse hubs, billing systems, and sales staff under one high-speed database core.</p>
+                    
+                    <div class="feature-box">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>Automated Cross-Department Workflows</h4>
+                            <p>Instantly trigger warehouse orders when sales close, and update accounting schedules automatically without manual entry.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>Advanced Predictive Analytics</h4>
+                            <p>Leverage custom forecasting modules to predict stock outages, employee trends, and annual cash flows before they occur.</p>
+                        </div>
+                    </div>
+                    
+                    <a href="404.html" class="btn-primary">Learn About Our Vision</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    NEW: CORE SYSTEMS DETAILS SECTION (3 Columns)
+    ==========================================-->
+    <section style="background: rgba(142, 68, 173, 0.02);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Modular Capabilities</span>
+                <h2>Architectural Foundations Built to Perform</h2>
+                <p>Explore the specialized core frameworks that empower your enterprise teams to communicate, audit, and transact faster.</p>
+            </div>
+            
+            <div class="team-grid" style="grid-template-columns: repeat(3, 1fr); justify-items: center;">
+                <!-- Card 1 -->
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div style="height: 180px; overflow: hidden; position: relative;">
+                        <img src="assets/features.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="Financial Ledger Servers">
+                    </div>
+                    <div class="team-info" style="text-align: left; padding: 25px;">
+                        <h3 style="margin-bottom: 10px;">High-Speed Ledger</h3>
+                        <p style="color: var(--text); font-weight: normal; margin-bottom: 15px; font-size: 14px;">Audit global transaction ledgers with sub-millisecond database updates. Connect POS systems, bank APIs, and tax modules seamlessly.</p>
+                        <a href="404.html" style="color: var(--primary); font-weight: 600; font-size: 14px;">Review Finance Core </a>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+                    <div style="height: 180px; overflow: hidden; position: relative;">
+                        <img src="assets/modules.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="Logistics Warehouse Operations">
+                    </div>
+                    <div class="team-info" style="text-align: left; padding: 25px;">
+                        <h3 style="margin-bottom: 10px;">Supply Coordination</h3>
+                        <p style="color: var(--text); font-weight: normal; margin-bottom: 15px; font-size: 14px;">Automate purchasing order routing, low-stock warnings, and warehouse inventory tracking using predictive replenishment algorithms.</p>
+                        <a href="404.html" style="color: var(--primary); font-weight: 600; font-size: 14px;">Review Logistics Core </a>
+                    </div>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+                    <div style="height: 180px; overflow: hidden; position: relative;">
+                        <img src="assets/about2.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="Corporate Management Meeting">
+                    </div>
+                    <div class="team-info" style="text-align: left; padding: 25px;">
+                        <h3 style="margin-bottom: 10px;">Integrated HR Systems</h3>
+                        <p style="color: var(--text); font-weight: normal; margin-bottom: 15px; font-size: 14px;">Manage salary calculations, employee credentials, attendance logs, and performance objectives under a single secure directory.</p>
+                        <a href="404.html" style="color: var(--primary); font-weight: 600; font-size: 14px;">Review HR Systems </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    NEW: ANALYTICAL REPORTING PREVIEW
+    ==========================================-->
+    <section>
+        <div class="container">
+            <div class="about-grid" style="align-items: center;">
+                <div class="about-content" data-aos="fade-right">
+                    <span class="section-tag">Interactive Analytics</span>
+                    <h2>Deeper Insights for Corporate Strategic Planning</h2>
+                    <p class="about-text">Do not wait for end-of-month manual reviews. Stackly ERP displays live business stats across customizable widgets, enabling executive stakeholders to check operational health anytime.</p>
+                    
+                    <div class="feature-box">
+                        <i class="fa-solid fa-gauge-high" style="font-size: 24px; color: var(--primary);"></i>
+                        <div>
+                            <h4>Dynamic Performance Monitors</h4>
+                            <p>Track sales representative success, regional invoice totals, and inventory turnover ratios on responsive visual progress bars.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <i class="fa-solid fa-file-invoice-dollar" style="font-size: 24px; color: var(--primary);"></i>
+                        <div>
+                            <h4>Automated Reconciliation</h4>
+                            <p>Direct bank integration compares incoming ledger receipts against outstanding invoices, automatically verifying client accounts.</p>
+                        </div>
+                    </div>
+                    
+                    <a href="404.html" class="btn-primary">View Core Platform Features</a>
+                </div>
+                <div class="about-images" data-aos="fade-left">
+                    <div class="about-glow" style="right: -50px; left: auto; background: radial-gradient(circle, rgba(142, 68, 173, 0.15), transparent 70%);"></div>
+                    <img src="assets/customers.webp" class="about-main-img" alt="Executive Reviewing Dashboard Analytics">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    STATS COUNTER SECTION
+    ==========================================-->
+    <section class="stats-counter-section" style="padding: 80px 0;">
+        <div class="hero-glow one" style="top: -200px; right: -200px;"></div>
+        <div class="hero-glow two" style="bottom: -200px; left: -200px;"></div>
+        <div class="container">
+            <div class="stats-counter-grid">
+                <div class="stats-counter-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-icon"><i class="fa-solid fa-building"></i></div>
+                    <div class="stat-number">2,400+</div>
+                    <div class="stat-label">Enterprise Clients</div>
+                </div>
+                <div class="stats-counter-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-icon"><i class="fa-solid fa-globe"></i></div>
+                    <div class="stat-number">45+</div>
+                    <div class="stat-label">Countries Served</div>
+                </div>
+                <div class="stats-counter-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-icon"><i class="fa-solid fa-database"></i></div>
+                    <div class="stat-number">99.99%</div>
+                    <div class="stat-label">Platform Uptime</div>
+                </div>
+                <div class="stats-counter-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-icon"><i class="fa-solid fa-headset"></i></div>
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Dedicated Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    TRUSTED BY SECTION
+    ==========================================-->
+    <section class="trusted-section">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 30px;">
+                <span class="section-tag">Trusted Worldwide</span>
+                <h2>Powering Industry Leaders</h2>
+                <p>Over 2,400 enterprises trust Stackly ERP to manage their critical business operations across the globe.</p>
+            </div>
+            <div class="trusted-logos">
+                <div class="trusted-logo" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fa-solid fa-industry"></i>
+                    <span>TechNova Corp</span>
+                </div>
+                <div class="trusted-logo" data-aos="fade-up" data-aos-delay="150">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <span>SwiftLogistics</span>
+                </div>
+                <div class="trusted-logo" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                    <span>MediCore Health</span>
+                </div>
+                <div class="trusted-logo" data-aos="fade-up" data-aos-delay="250">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>RetailPro Global</span>
+                </div>
+                <div class="trusted-logo" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fa-solid fa-landmark"></i>
+                    <span>FinServe Capital</span>
+                </div>
+                <div class="trusted-logo" data-aos="fade-up" data-aos-delay="350">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>EduTech Systems</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    TESTIMONIALS SECTION
+    ==========================================-->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What Clients Say</span>
+                <h2>Trusted by Industry Leaders</h2>
+                <p>Hear from enterprise operations directors and CFOs who transformed their businesses with Stackly ERP.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="testimonial-text">"Stackly ERP unified our entire supply chain and finance teams under one platform. We eliminated three separate SaaS subscriptions and saved over $180K annually in licensing fees."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar"><i class="fa-solid fa-user"></i></div>
+                        <div>
+                            <div class="testimonial-name">Robert Chen</div>
+                            <div class="testimonial-role">COO, TechNova Manufacturing</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="testimonial-text">"The real-time inventory tracking and automated reorder alerts reduced our stockout incidents by 78%. Our warehouse managers now have complete visibility across 12 distribution centers."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar"><i class="fa-solid fa-user"></i></div>
+                        <div>
+                            <div class="testimonial-name">Maria Santos</div>
+                            <div class="testimonial-role">VP of Operations, Global Retail Hub</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="testimonial-text">"Month-end close went from 12 days to 3 days. The automated reconciliation and audit trail features alone justified the investment within the first quarter of deployment."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar"><i class="fa-solid fa-user"></i></div>
+                        <div>
+                            <div class="testimonial-name">James Mitchell</div>
+                            <div class="testimonial-role">CFO, Apex Healthcare Group</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    INDUSTRIES SECTION
+    ==========================================-->
+    <section style="background: var(--white); border-top: 1px solid rgba(142,68,173,0.05);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Industry Solutions</span>
+                <h2>Built for Every Industry</h2>
+                <p>Our modular architecture adapts to the unique operational demands of diverse business sectors worldwide.</p>
+            </div>
+            <div class="industry-grid">
+                <div class="industry-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="industry-icon"><i class="fa-solid fa-industry"></i></div>
+                    <h4>Manufacturing</h4>
+                    <p>Track raw materials, production schedules, and quality control metrics across multiple factory locations.</p>
+                </div>
+                <div class="industry-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="industry-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h4>Logistics</h4>
+                    <p>Optimize route planning, warehouse allocation, and shipment tracking with real-time GPS integration.</p>
+                </div>
+                <div class="industry-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="industry-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                    <h4>Retail & E-Commerce</h4>
+                    <p>Sync POS data, manage product catalogs, and automate inventory replenishment across online and offline channels.</p>
+                </div>
+                <div class="industry-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="industry-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h4>Healthcare</h4>
+                    <p>Manage patient billing, supply procurement, and compliance reporting with HIPAA-aligned data workflows.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    CTA SECTION
+    ==========================================-->
+    <section class="cta-section">
+        <div class="hero-glow one" style="top: -200px; right: -200px;"></div>
+        <div class="hero-glow two" style="bottom: -200px; left: -200px;"></div>
+        <div class="container cta-content">
+            <h2 data-aos="fade-up">Ready to Transform Your Enterprise?</h2>
+            <p data-aos="fade-up" data-aos-delay="100">Join 2,400+ companies that trust Stackly ERP to manage their critical operations. Start your free trial today or schedule a personalized demo with our specialists.</p>
+            <div class="cta-buttons" data-aos="fade-up" data-aos-delay="200">
+                <a href="404.html" class="btn-primary">Request Free Demo</a>
+                <a href="404.html" class="btn-outline">View Pricing Plans</a>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    FOOTER
+    ==========================================-->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col footer-desc">
+                <a href="index.html" class="logo">
+                    <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+                </a>
+                <p>Empowering industries worldwide with flexible, secure, and modern enterprise software. Real-time data. Accelerated results.</p>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="modules.html">Modules</a></li>
+                    <li><a href="features.html">Features</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="404.html">Pricing</a></li>
+                    <li><a href="404.html">Customers</a></li>
+                    <li><a href="404.html">Blog</a></li>
+                    <li><a href="404.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col footer-contact">
+                <h3>Get In Touch</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Suite 500, Tech Towers, Cybercity</p>
+                <p><i class="fa-solid fa-phone"></i> +1 (800) 555-ERPS</p>
+                <p><i class="fa-solid fa-envelope"></i> contact@stacklyerp.com</p>
+                <p><i class="fa-solid fa-clock"></i> Mon - Fri: 9 AM - 6 PM</p>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Stackly ERP Inc. All Rights Reserved.</p>
+            <div>
+                <a href="404.html">Privacy Policy</a>
+                <a href="404.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

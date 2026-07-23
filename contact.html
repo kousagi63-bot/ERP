@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Stackly ERP</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!--=========================================
+    HEADER
+    ==========================================-->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+            </a>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="modules.html">Modules</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="customers.html">Customers</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-btns">
+                <a href="login.html" class="login-icon-btn"><i class="fa-solid fa-right-to-bracket"></i></a>
+                <a href="login.html" class="login-btn">Login</a>
+            </div>
+            <div class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!--=========================================
+    MOBILE MENU
+    ==========================================-->
+    <div class="mobile-menu">
+        <div class="close-btn">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="modules.html">Modules</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="customers.html">Customers</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="login.html" class="mobile-login">Login</a>
+    </div>
+
+    <!--=========================================
+    HERO BANNER
+    ==========================================-->
+    <section class="hero" style="min-height: 50vh; padding: 140px 0 60px;">
+        <div class="hero-bg">
+            <img src="contact.webp" alt="Contact Us">
+        </div>
+        <div class="hero-glow one"></div>
+        <div class="container" style="text-align: center;">
+            <span class="hero-tag" data-aos="fade-down">Connect With Us</span>
+            <h1 data-aos="fade-up" style="font-size: 52px; color: var(--white); margin-bottom: 20px;">Request an Enterprise Demo</h1>
+            <p data-aos="fade-up" style="font-size: 18px; color: rgba(255,255,255,0.8); max-width: 800px; margin: 0 auto;">Speak with an implementation specialist to map your organization's schema, select modules, and forecast SaaS savings.</p>
+        </div>
+    </section>
+
+    <!--=========================================
+    CONTACT FORM & INFO
+    ==========================================-->
+    <section>
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Info Column -->
+                <div class="contact-info-col" data-aos="fade-right">
+                    <!-- Headquarters Photo Card -->
+                    <div style="border-radius: 20px; overflow: hidden; box-shadow: var(--shadow); border: 1px solid rgba(142,68,173,0.05);">
+                        <img src="assets/office.webp" style="width: 100%; height: 200px; object-fit: cover;" alt="Stackly Corporate Lobby">
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="contact-details">
+                            <h3>Corporate Headquarters</h3>
+                            <p>Suite 500, Tech Towers, Cybercity, CA 94016</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="contact-details">
+                            <h3>General Operations</h3>
+                            <p>+1 (800) 555-ERPS (Mon-Fri, 9AM - 6PM)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="contact-details">
+                            <h3>Specialist Support</h3>
+                            <p>contact@stacklyerp.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Form Column -->
+                <div class="contact-form-col" data-aos="fade-left">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Arthur Dent">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Work Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="arthur@guide.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number (10 digits)</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="9876543210">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Company Name</label>
+                            <input type="text" id="company" class="form-control" placeholder="Megadodo Publications">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Describe Your Requirements</label>
+                            <textarea id="message" class="form-control" placeholder="What departments are you looking to sync?"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary" style="width: 100%; border: none;">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    OFFICE LOCATIONS
+    ==========================================-->
+    <section style="background: rgba(142, 68, 173, 0.03);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Global Presence</span>
+                <h2>Our Office Locations</h2>
+                <p>We serve clients worldwide with regional offices providing local support and expertise.</p>
+            </div>
+            <div class="offices-grid">
+                <div class="office-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="office-card-img">
+                        <img src="assets/office.webp" alt="San Francisco Headquarters">
+                    </div>
+                    <div class="office-card-body">
+                        <h4><i class="fa-solid fa-location-dot"></i> San Francisco, USA</h4>
+                        <p>Suite 500, Tech Towers, Cybercity, CA 94016</p>
+                        <p>+1 (800) 555-ERPS</p>
+                        <span class="office-badge">Global Headquarters</span>
+                    </div>
+                </div>
+                <div class="office-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="office-card-img">
+                        <img src="assets/about.webp" alt="London European Office">
+                    </div>
+                    <div class="office-card-body">
+                        <h4><i class="fa-solid fa-location-dot"></i> London, United Kingdom</h4>
+                        <p>Level 12, Canary Wharf Tower, E14 5AB</p>
+                        <p>+44 20 7946 0958</p>
+                        <span class="office-badge">European Operations</span>
+                    </div>
+                </div>
+                <div class="office-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="office-card-img">
+                        <img src="assets/about2.webp" alt="Singapore Asia Pacific Office">
+                    </div>
+                    <div class="office-card-body">
+                        <h4><i class="fa-solid fa-location-dot"></i> Singapore</h4>
+                        <p>8 Marina View, Asia Square Tower 1, 018960</p>
+                        <p>+65 6123 4567</p>
+                        <span class="office-badge">Asia Pacific Hub</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    LIVE SUPPORT & CONTACT OPTIONS
+    ==========================================-->
+    <section class="live-chat-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Support Options</span>
+                <h2>Multiple Ways to Reach Us</h2>
+                <p>Choose the support channel that works best for your team's needs.</p>
+            </div>
+            <div class="chat-features-grid">
+                <div class="chat-feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="chat-icon"><i class="fa-solid fa-comments"></i></div>
+                    <h4>Live Chat Support</h4>
+                    <p>Chat with our support engineers in real-time during business hours. Average response time: under 2 minutes for urgent issues.</p>
+                </div>
+                <div class="chat-feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="chat-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                    <h4>Priority Phone Line</h4>
+                    <p>Enterprise clients get a dedicated phone line with direct access to senior engineers. No phone trees, no wait queues.</p>
+                </div>
+                <div class="chat-feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="chat-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <h4>Knowledge Base</h4>
+                    <p>Access 500+ articles, video tutorials, and implementation guides. Search by module, feature, or common use case.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    CONTACT TESTIMONIALS
+    ==========================================-->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Client Experiences</span>
+                <h2>What Our Clients Say About Working With Us</h2>
+                <p>Our implementation and support teams are committed to your success.</p>
+            </div>
+            <div class="mini-testimonials">
+                <div class="mini-testimonial" data-aos="fade-right">
+                    <div class="mini-avatar"><i class="fa-solid fa-user"></i></div>
+                    <div>
+                        <p class="mini-text">"The onboarding team had us fully operational in just 10 days. Their step-by-step approach made the migration completely stress-free."</p>
+                        <div class="mini-name">Alexandra Petrov</div>
+                        <div class="mini-role">IT Director, Vertex Industries</div>
+                    </div>
+                </div>
+                <div class="mini-testimonial" data-aos="fade-left">
+                    <div class="mini-avatar"><i class="fa-solid fa-user"></i></div>
+                    <div>
+                        <p class="mini-text">"Their support response time is incredible. Every ticket is resolved within hours, and our dedicated account manager knows our system inside out."</p>
+                        <div class="mini-name">Benjamin Torres</div>
+                        <div class="mini-role">VP of Technology, Apex Retail Hub</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    CONTACT CTA SECTION
+    ==========================================-->
+    <section class="cta-section">
+        <div class="hero-glow one" style="top: -200px; right: -200px;"></div>
+        <div class="hero-glow two" style="bottom: -200px; left: -200px;"></div>
+        <div class="container cta-content">
+            <h2 data-aos="fade-up">Ready to Get Started?</h2>
+            <p data-aos="fade-up" data-aos-delay="100">Book a personalized 30-minute demo with one of our enterprise specialists. We'll map your current workflows and show you exactly how Stackly ERP can help.</p>
+            <div class="cta-buttons" data-aos="fade-up" data-aos-delay="200">
+                <a href="404.html" class="btn-primary">Book a Demo</a>
+                <a href="404.html" class="btn-outline">View Pricing</a>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    FOOTER
+    ==========================================-->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col footer-desc">
+                <a href="index.html" class="logo">
+                    <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+                </a>
+                <p>Empowering industries worldwide with flexible, secure, and modern enterprise software. Real-time data. Accelerated results.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="modules.html">Modules</a></li>
+                    <li><a href="features.html">Features</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="404.html">Pricing</a></li>
+                    <li><a href="404.html">Customers</a></li>
+                    <li><a href="404.html">Blog</a></li>
+                    <li><a href="404.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-contact">
+                <h3>Get In Touch</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Suite 500, Tech Towers, Cybercity</p>
+                <p><i class="fa-solid fa-phone"></i> +1 (800) 555-ERPS</p>
+                <p><i class="fa-solid fa-envelope"></i> contact@stacklyerp.com</p>
+                <p><i class="fa-solid fa-clock"></i> Mon - Fri: 9 AM - 6 PM</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Stackly ERP Inc. All Rights Reserved.</p>
+            <div>
+                <a href="404.html">Privacy Policy</a>
+                <a href="404.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

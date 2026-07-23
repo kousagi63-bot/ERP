@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard | Stackly ERP</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-body">
+        <!-- SIDEBAR -->
+        <aside class="dash-sidebar" id="dashSidebar">
+            <div class="dash-sidebar-logo">
+                <a href="index.html">
+                    <svg class="logo-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#lg2)" stroke-width="2.5">
+                        <defs><linearGradient id="lg2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#8e44ad"/><stop offset="100%" stop-color="#b06ad5"/></linearGradient></defs>
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/>
+                    </svg>
+                    <span class="logo-text">Stackly <span class="logo-accent">ERP</span></span>
+                </a>
+                <span class="dash-sidebar-close" onclick="toggleSidebar()"><i class="fa-solid fa-xmark"></i></span>
+            </div>
+
+            <nav class="dash-sidebar-nav">
+                <div class="dash-sidebar-section">
+                    <div class="dash-sidebar-label">Main</div>
+                    <a class="dash-nav-link active" data-section="overview" onclick="showSection('overview')"><i class="fa-solid fa-grid-2"></i> Overview</a>
+                    <a class="dash-nav-link" data-section="tasks" onclick="showSection('tasks')"><i class="fa-solid fa-list-check"></i> My Tasks <span class="nav-badge">5</span></a>
+                    <a class="dash-nav-link" data-section="projects" onclick="showSection('projects')"><i class="fa-solid fa-folder-open"></i> Projects</a>
+                    <a class="dash-nav-link" data-section="calendar" onclick="showSection('calendar')"><i class="fa-solid fa-calendar-days"></i> Calendar</a>
+                </div>
+
+                <div class="dash-sidebar-section">
+                    <div class="dash-sidebar-label">Workspace</div>
+                    <a class="dash-nav-link" data-section="documents" onclick="showSection('documents')"><i class="fa-solid fa-file-lines"></i> Documents</a>
+                    <a class="dash-nav-link" data-section="reports" onclick="showSection('reports')"><i class="fa-solid fa-chart-simple"></i> Reports</a>
+                    <a class="dash-nav-link" data-section="approvals" onclick="showSection('approvals')"><i class="fa-solid fa-clipboard-check"></i> Approvals <span class="nav-badge">3</span></a>
+                    <a class="dash-nav-link" data-section="messages" onclick="showSection('messages')"><i class="fa-solid fa-envelope"></i> Messages <span class="nav-badge blue">2</span></a>
+                </div>
+
+                <div class="dash-sidebar-section">
+                    <div class="dash-sidebar-label">Account</div>
+                    <a class="dash-nav-link" data-section="settings" onclick="showSection('settings')"><i class="fa-solid fa-gear"></i> Settings</a>
+                    <a class="dash-nav-link" data-section="support" onclick="showSection('support')"><i class="fa-solid fa-life-ring"></i> Support</a>
+                    <a class="dash-nav-link" data-section="help" onclick="showSection('help')"><i class="fa-solid fa-circle-question"></i> Help Center</a>
+                </div>
+            </nav>
+
+            <div class="dash-sidebar-footer">
+                <div class="dash-sidebar-user">
+                    <div class="dash-user-avatar blue">JD</div>
+                    <div class="dash-user-info">
+                        <div class="dash-user-name">Jane Doe</div>
+                        <div class="dash-user-role">Finance Manager</div>
+                    </div>
+                </div>
+                <a class="dash-logout-btn" href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Sign Out</a>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="dash-main">
+            <div class="dash-topbar">
+                <div class="dash-topbar-left">
+                    <span class="dash-menu-toggle" onclick="toggleSidebar()"><i class="fa-solid fa-bars"></i></span>
+                    <h1 id="pageTitle">Overview</h1>
+                </div>
+                <div class="dash-topbar-right">
+                    <a href="404.html" class="dash-topbar-icon"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="404.html" class="dash-topbar-icon"><i class="fa-solid fa-bell"></i><span class="notif-dot"></span></a>
+                </div>
+            </div>
+
+            <div class="dash-content">
+                <!-- OVERVIEW SECTION -->
+                <div class="dash-section active" id="sec-overview">
+                    <div class="dash-stats-grid" data-aos="fade-up">
+                        <div class="dash-stat-card">
+                            <div class="dash-stat-icon purple"><i class="fa-solid fa-list-check"></i></div>
+                            <div><div class="dash-stat-num">5</div><div class="dash-stat-lbl">Pending Tasks</div><div class="dash-stat-change up">2 due today</div></div>
+                        </div>
+                        <div class="dash-stat-card">
+                            <div class="dash-stat-icon blue"><i class="fa-solid fa-folder-open"></i></div>
+                            <div><div class="dash-stat-num">3</div><div class="dash-stat-lbl">Active Projects</div><div class="dash-stat-change up">On track</div></div>
+                        </div>
+                        <div class="dash-stat-card">
+                            <div class="dash-stat-icon green"><i class="fa-solid fa-clipboard-check"></i></div>
+                            <div><div class="dash-stat-num">3</div><div class="dash-stat-lbl">Pending Approvals</div><div class="dash-stat-change down">1 overdue</div></div>
+                        </div>
+                        <div class="dash-stat-card">
+                            <div class="dash-stat-icon orange"><i class="fa-solid fa-file-lines"></i></div>
+                            <div><div class="dash-stat-num">12</div><div class="dash-stat-lbl">Documents Shared</div><div class="dash-stat-change up">This month</div></div>
+                        </div>
+                    </div>
+
+                    <div class="dash-grid-3">
+                        <div class="dash-card">
+                            <div class="dash-card-header"><h3>Recent Activity</h3><a href="404.html">View All</a></div>
+                            <div class="dash-card-body">
+                                <ul class="dash-activity-list">
+                                    <li class="dash-activity-item"><div class="dash-activity-dot purple"></div><div><div class="dash-activity-text"><strong>Invoice #2847</strong> was approved for Acme Corp</div><div class="dash-activity-time">10 minutes ago</div></div></li>
+                                    <li class="dash-activity-item"><div class="dash-activity-dot blue"></div><div><div class="dash-activity-text"><strong>Q3 Report</strong> draft was submitted for review</div><div class="dash-activity-time">1 hour ago</div></div></li>
+                                    <li class="dash-activity-item"><div class="dash-activity-dot green"></div><div><div class="dash-activity-text"><strong>Travel Budget</strong> request approved by Manager</div><div class="dash-activity-time">3 hours ago</div></div></li>
+                                    <li class="dash-activity-item"><div class="dash-activity-dot orange"></div><div><div class="dash-activity-text"><strong>Vendor Contract</strong> needs your review</div><div class="dash-activity-time">Yesterday</div></div></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="dash-card">
+                            <div class="dash-card-header"><h3>Quick Actions</h3></div>
+                            <div class="dash-card-body">
+                                <div class="dash-quick-actions">
+                                    <span class="dash-quick-action" style="pointer-events:none;opacity:.5;cursor:default;"><i class="fa-solid fa-plus"></i><span>New Task</span></span>
+                                    <span class="dash-quick-action" style="pointer-events:none;opacity:.5;cursor:default;"><i class="fa-solid fa-upload"></i><span>Upload File</span></span>
+                                    <span class="dash-quick-action" style="pointer-events:none;opacity:.5;cursor:default;"><i class="fa-solid fa-chart-bar"></i><span>Run Report</span></span>
+                                    <span class="dash-quick-action" style="pointer-events:none;opacity:.5;cursor:default;"><i class="fa-solid fa-paper-plane"></i><span>Send Message</span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TASKS SECTION -->
+                <div class="dash-section" id="sec-tasks" style="display:none;">
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>My Tasks</h3><a href="404.html">+ Add Task</a></div>
+                        <div class="dash-card-body">
+                            <table class="dash-table">
+                                <thead><tr><th>Task</th><th>Project</th><th>Due Date</th><th>Status</th></tr></thead>
+                                <tbody>
+                                    <tr><td><strong>Review Q3 financial report</strong></td><td>Finance</td><td>Today</td><td><span class="status-badge pending">In Progress</span></td></tr>
+                                    <tr><td><strong>Approve vendor invoice #2847</strong></td><td>Procurement</td><td>Today</td><td><span class="status-badge active">Completed</span></td></tr>
+                                    <tr><td><strong>Submit travel budget request</strong></td><td>Admin</td><td>Jul 25</td><td><span class="status-badge pending">In Progress</span></td></tr>
+                                    <tr><td><strong>Update client proposal document</strong></td><td>Sales</td><td>Jul 26</td><td><span class="status-badge inactive">Pending</span></td></tr>
+                                    <tr><td><strong>Sign off on new vendor contract</strong></td><td>Procurement</td><td>Jul 28</td><td><span class="status-badge inactive">Pending</span></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECTS SECTION -->
+                <div class="dash-section" id="sec-projects" style="display:none;">
+                    <div class="dash-stats-grid">
+                        <div class="dash-stat-card"><div class="dash-stat-icon blue"><i class="fa-solid fa-diagram-project"></i></div><div><div class="dash-stat-num">3</div><div class="dash-stat-lbl">Active Projects</div></div></div>
+                        <div class="dash-stat-card"><div class="dash-stat-icon green"><i class="fa-solid fa-circle-check"></i></div><div><div class="dash-stat-num">7</div><div class="dash-stat-lbl">Completed</div></div></div>
+                        <div class="dash-stat-card"><div class="dash-stat-icon orange"><i class="fa-solid fa-clock"></i></div><div><div class="dash-stat-num">2</div><div class="dash-stat-lbl">Awaiting Review</div></div></div>
+                        <div class="dash-stat-card"><div class="dash-stat-icon red"><i class="fa-solid fa-triangle-exclamation"></i></div><div><div class="dash-stat-num">0</div><div class="dash-stat-lbl">At Risk</div></div></div>
+                    </div>
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Project Overview</h3></div>
+                        <div class="dash-card-body">
+                            <table class="dash-table">
+                                <thead><tr><th>Project</th><th>Team</th><th>Progress</th><th>Status</th></tr></thead>
+                                <tbody>
+                                    <tr><td><strong>Q3 Financial Audit</strong></td><td>Finance</td><td>72%</td><td><span class="status-badge active">On Track</span></td></tr>
+                                    <tr><td><strong>Vendor Contract Renewal</strong></td><td>Procurement</td><td>35%</td><td><span class="status-badge pending">In Progress</span></td></tr>
+                                    <tr><td><strong>HR Policy Update</strong></td><td>HR</td><td>10%</td><td><span class="status-badge inactive">Just Started</span></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CALENDAR SECTION -->
+                <div class="dash-section" id="sec-calendar" style="display:none;">
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Upcoming Events</h3></div>
+                        <div class="dash-card-body">
+                            <ul class="dash-activity-list">
+                                <li class="dash-activity-item"><div class="dash-activity-dot blue"></div><div><div class="dash-activity-text"><strong>Finance Review Meeting</strong> — 10:00 AM Today</div><div class="dash-activity-time">Conference Room A</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot purple"></div><div><div class="dash-activity-text"><strong>Vendor Call — TechSupply Co.</strong> — 2:00 PM Tomorrow</div><div class="dash-activity-time">Zoom</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot green"></div><div><div class="dash-activity-text"><strong>HR Town Hall</strong> — 11:00 AM, Jul 25</div><div class="dash-activity-time">Main Auditorium</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot orange"></div><div><div class="dash-activity-text"><strong>Q3 Budget Deadline</strong> — Jul 28</div><div class="dash-activity-time">Submit to Finance Director</div></div></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DOCUMENTS SECTION -->
+                <div class="dash-section" id="sec-documents" style="display:none;">
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>My Documents</h3><a href="404.html">+ Upload</a></div>
+                        <div class="dash-card-body">
+                            <table class="dash-table">
+                                <thead><tr><th>Document</th><th>Size</th><th>Modified</th><th>Status</th></tr></thead>
+                                <tbody>
+                                    <tr><td><i class="fa-solid fa-file-pdf" style="color:#e74c3c; margin-right:8px;"></i>Q3_Financial_Report.pdf</td><td>2.4 MB</td><td>Today</td><td><span class="status-badge active">Final</span></td></tr>
+                                    <tr><td><i class="fa-solid fa-file-word" style="color:#3498db; margin-right:8px;"></i>Vendor_Contract_Draft.docx</td><td>890 KB</td><td>Yesterday</td><td><span class="status-badge pending">Draft</span></td></tr>
+                                    <tr><td><i class="fa-solid fa-file-excel" style="color:#27ae60; margin-right:8px;"></i>Budget_Forecast_2026.xlsx</td><td>1.1 MB</td><td>Jul 18</td><td><span class="status-badge active">Final</span></td></tr>
+                                    <tr><td><i class="fa-solid fa-file-powerpoint" style="color:#f39c12; margin-right:8px;"></i>Travel_Budget_Request.pptx</td><td>3.5 MB</td><td>Jul 15</td><td><span class="status-badge pending">Under Review</span></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- REPORTS SECTION -->
+                <div class="dash-section" id="sec-reports" style="display:none;">
+                    <div class="dash-stats-grid">
+                        <div class="dash-stat-card"><div class="dash-stat-icon purple"><i class="fa-solid fa-chart-pie"></i></div><div><div class="dash-stat-num">8</div><div class="dash-stat-lbl">Reports Generated</div></div></div>
+                        <div class="dash-stat-card"><div class="dash-stat-icon blue"><i class="fa-solid fa-download"></i></div><div><div class="dash-stat-num">24</div><div class="dash-stat-lbl">Downloads This Month</div></div></div>
+                    </div>
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Recent Reports</h3></div>
+                        <div class="dash-card-body">
+                            <table class="dash-table">
+                                <thead><tr><th>Report</th><th>Type</th><th>Date</th><th>Actions</th></tr></thead>
+                                <tbody>
+                                    <tr><td><strong>Monthly Expense Summary</strong></td><td>Finance</td><td>Jul 20, 2026</td><td><a href="404.html" style="color:var(--primary); font-size:13px; font-weight:600;">Download</a></td></tr>
+                                    <tr><td><strong>Vendor Performance Review</strong></td><td>Procurement</td><td>Jul 15, 2026</td><td><a href="404.html" style="color:var(--primary); font-size:13px; font-weight:600;">Download</a></td></tr>
+                                    <tr><td><strong>Q2 Payroll Summary</strong></td><td>HR</td><td>Jul 10, 2026</td><td><a href="404.html" style="color:var(--primary); font-size:13px; font-weight:600;">Download</a></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- APPROVALS SECTION -->
+                <div class="dash-section" id="sec-approvals" style="display:none;">
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Pending Approvals</h3></div>
+                        <div class="dash-card-body">
+                            <table class="dash-table">
+                                <thead><tr><th>Item</th><th>Submitted By</th><th>Type</th><th>Actions</th></tr></thead>
+                                <tbody>
+                                    <tr><td><strong>Expense Claim — $1,240</strong></td><td>Mark Reynolds</td><td>Expense</td><td><a href="404.html" style="color:#27ae60; font-weight:600; margin-right:12px;">Approve</a><a href="404.html" style="color:#e74c3c; font-weight:600;">Reject</a></td></tr>
+                                    <tr><td><strong>Leave Request — Jul 28-30</strong></td><td>Sarah Chen</td><td>Leave</td><td><a href="404.html" style="color:#27ae60; font-weight:600; margin-right:12px;">Approve</a><a href="404.html" style="color:#e74c3c; font-weight:600;">Reject</a></td></tr>
+                                    <tr><td><strong>Purchase Order #4521</strong></td><td>James Liu</td><td>Procurement</td><td><a href="404.html" style="color:#27ae60; font-weight:600; margin-right:12px;">Approve</a><a href="404.html" style="color:#e74c3c; font-weight:600;">Reject</a></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MESSAGES SECTION -->
+                <div class="dash-section" id="sec-messages" style="display:none;">
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Messages</h3><a href="404.html">Compose</a></div>
+                        <div class="dash-card-body">
+                            <ul class="dash-activity-list">
+                                <li class="dash-activity-item"><div class="dash-activity-dot blue"></div><div><div class="dash-activity-text"><strong>Alex Morgan</strong> shared "Q3 Forecast" with you</div><div class="dash-activity-time">10 min ago</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot green"></div><div><div class="dash-activity-text"><strong>Sarah Chen</strong> commented on your report</div><div class="dash-activity-time">1 hour ago</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot purple"></div><div><div class="dash-activity-text"><strong>System</strong> — Monthly expense report is ready</div><div class="dash-activity-time">Yesterday</div></div></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SETTINGS SECTION -->
+                <div class="dash-section" id="sec-settings" style="display:none;">
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Account Settings</h3></div>
+                        <div class="dash-card-body">
+                            <ul class="dash-activity-list">
+                                <li class="dash-activity-item"><div class="dash-activity-dot blue"></div><div><div class="dash-activity-text"><strong>Profile Information</strong> — Update your name, email, and profile photo</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot green"></div><div><div class="dash-activity-text"><strong>Password & Security</strong> — Change password and enable 2FA</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot purple"></div><div><div class="dash-activity-text"><strong>Notification Preferences</strong> — Manage email and in-app alerts</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot orange"></div><div><div class="dash-activity-text"><strong>Language & Timezone</strong> — Set your preferred locale</div></div></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SUPPORT SECTION -->
+                <div class="dash-section" id="sec-support" style="display:none;">
+                    <div class="dash-grid-2">
+                        <div class="dash-card">
+                            <div class="dash-card-header"><h3>Submit a Ticket</h3></div>
+                            <div class="dash-card-body">
+                                <ul class="dash-activity-list">
+                                    <li class="dash-activity-item"><div class="dash-activity-dot blue"></div><div><div class="dash-activity-text"><strong>Technical Issue</strong> — Report system bugs or errors</div></div></li>
+                                    <li class="dash-activity-item"><div class="dash-activity-dot green"></div><div><div class="dash-activity-text"><strong>Billing Question</strong> — Invoices, payments, and plan changes</div></div></li>
+                                    <li class="dash-activity-item"><div class="dash-activity-dot purple"></div><div><div class="dash-activity-text"><strong>Feature Request</strong> — Suggest improvements or new features</div></div></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="dash-card">
+                            <div class="dash-card-header"><h3>Open Tickets</h3></div>
+                            <div class="dash-card-body">
+                                <table class="dash-table">
+                                    <thead><tr><th>Ticket</th><th>Status</th></tr></thead>
+                                    <tbody>
+                                        <tr><td><strong>#1042</strong> — Login timeout issue</td><td><span class="status-badge active">Resolved</span></td></tr>
+                                        <tr><td><strong>#1058</strong> — Export CSV formatting</td><td><span class="status-badge pending">Open</span></td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HELP SECTION -->
+                <div class="dash-section" id="sec-help" style="display:none;">
+                    <div class="dash-card">
+                        <div class="dash-card-header"><h3>Help Center</h3></div>
+                        <div class="dash-card-body">
+                            <ul class="dash-activity-list">
+                                <li class="dash-activity-item"><div class="dash-activity-dot blue"></div><div><div class="dash-activity-text"><strong>Getting Started Guide</strong> — Learn the basics of your dashboard</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot green"></div><div><div class="dash-activity-text"><strong>Video Tutorials</strong> — Step-by-step walkthroughs for every module</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot purple"></div><div><div class="dash-activity-text"><strong>API Documentation</strong> — Developer guides and endpoint reference</div></div></li>
+                                <li class="dash-activity-item"><div class="dash-activity-dot orange"></div><div><div class="dash-activity-text"><strong>Community Forum</strong> — Ask questions and share tips with other users</div></div></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="index.js"></script>
+    <script>
+        function toggleSidebar() {
+            document.getElementById('dashSidebar').classList.toggle('open');
+        }
+
+        function showSection(id) {
+            document.querySelectorAll('.dash-section').forEach(s => s.style.display = 'none');
+            document.querySelectorAll('.dash-nav-link').forEach(l => l.classList.remove('active'));
+
+            var sec = document.getElementById('sec-' + id);
+            if (sec) sec.style.display = 'block';
+
+            var nav = document.querySelector('.dash-nav-link[data-section="' + id + '"]');
+            if (nav) nav.classList.add('active');
+
+            var titles = {
+                overview: 'Overview', tasks: 'My Tasks', projects: 'Projects',
+                calendar: 'Calendar', documents: 'Documents', reports: 'Reports',
+                approvals: 'Approvals', messages: 'Messages', settings: 'Settings',
+                support: 'Support', help: 'Help Center'
+            };
+            document.getElementById('pageTitle').textContent = titles[id] || 'Dashboard';
+
+            if (typeof AOS !== 'undefined') AOS.refresh();
+        }
+    </script>
+</body>
+</html>

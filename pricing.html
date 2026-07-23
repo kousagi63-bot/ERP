@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans | Stackly ERP</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!--=========================================
+    HEADER
+    ==========================================-->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+            </a>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="modules.html">Modules</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="pricing.html" class="active">Pricing</a></li>
+                    <li><a href="customers.html">Customers</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-btns">
+                <a href="login.html" class="login-icon-btn"><i class="fa-solid fa-right-to-bracket"></i></a>
+                <a href="login.html" class="login-btn">Login</a>
+            </div>
+            <div class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!--=========================================
+    MOBILE MENU
+    ==========================================-->
+    <div class="mobile-menu">
+        <div class="close-btn">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="modules.html">Modules</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html" class="active">Pricing</a>
+        <a href="customers.html">Customers</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="mobile-login">Login</a>
+    </div>
+
+    <!--=========================================
+    HERO BANNER
+    ==========================================-->
+    <section class="hero" style="min-height: 50vh; padding: 140px 0 60px;">
+        <div class="hero-bg">
+            <img src="price.webp" alt="Enterprise Pricing">
+        </div>
+        <div class="hero-glow one"></div>
+        <div class="container" style="text-align: center;">
+            <span class="hero-tag" data-aos="fade-down">Flexible Subscription</span>
+            <h1 data-aos="fade-up" style="font-size: 52px; color: var(--white); margin-bottom: 20px;">Transparent Pricing Built for Scale</h1>
+            <p data-aos="fade-up" style="font-size: 18px; color: rgba(255,255,255,0.8); max-width: 800px; margin: 0 auto;">No hidden implementation charges. Scale your departments with predictable subscription costs adjusted to active users and data volume.</p>
+        </div>
+    </section>
+
+    <!--=========================================
+    PRICING PLANS
+    ==========================================-->
+    <section>
+        <div class="container">
+            <div class="pricing-toggle-wrap" data-aos="fade-up">
+                <span>Monthly</span>
+                <div class="toggle-switch"></div>
+                <span>Yearly</span>
+                <span class="discount-badge">Save 20%</span>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Starter Plan -->
+                <div class="pricing-card" data-plan="starter" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pricing-header">
+                        <h3>Starter Core</h3>
+                        <p>Essential resource management tools for small businesses.</p>
+                        <div class="pricing-price">
+                            <span class="amount">$49</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features-list">
+                        <li><i class="fa-solid fa-circle-check"></i> <span>Core Finance Module</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span>Up to 5 Active Users</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span>10 GB Cloud Storage</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span>Standard SLA Support</span></li>
+                        <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> <span>HR & Payroll Suite</span></li>
+                        <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> <span>Custom REST API Access</span></li>
+                    </ul>
+                    <a href="404.html" class="btn-primary">Get Started</a>
+                </div>
+                
+                <!-- Growth Plan -->
+                <div class="pricing-card popular" data-plan="growth" data-aos="fade-up" data-aos-delay="200">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Growth Scale</h3>
+                        <p>Comprehensive department syncing for accelerating organizations.</p>
+                        <div class="pricing-price">
+                            <span class="amount">$129</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features-list">
+                        <li><i class="fa-solid fa-circle-check"></i> <span>Finance & HR Modules</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span>Up to 25 Active Users</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span>100 GB Cloud Storage</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span>CRM Pipeline Tracker</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span>Priority Email Support</span></li>
+                        <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> <span>Custom REST API Access</span></li>
+                    </ul>
+                    <a href="404.html" class="btn-primary" style="background: var(--primary);">Choose Growth</a>
+                </div>
+                
+                <!-- Enterprise Plan -->
+                <div class="pricing-card" data-plan="enterprise" data-aos="fade-up" data-aos-delay="300">
+                    <div class="pricing-header">
+                        <h3>Enterprise Core</h3>
+                        <p>Custom data systems and full access modules for large corporations.</p>
+                        <div class="pricing-price">
+                            <span class="amount">$299</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features-list">
+                        <li><i class="fa-solid fa-circle-check"></i> <span>All Core & Premium Modules</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span>Unlimited User Licences</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span>1 TB High-Speed Storage</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span>Custom API & Webhooks</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span>24/7 Phone & Slack SLA</span></li>
+                        <li><i class="fa-solid fa-circle-check"></i> <span>Dedicated Account Manager</span></li>
+                    </ul>
+                    <a href="404.html" class="btn-primary">Contact Sales</a>
+                </div>
+            </div>
+            
+            <!-- Dynamic Pricing Calculator -->
+            <div class="calculator-section" data-aos="fade-up">
+                <div class="calc-grid">
+                    <div class="calc-inputs">
+                        <span class="section-tag" style="margin-bottom: 10px;">Price Estimator</span>
+                        <h2 style="margin-bottom: 30px; font-size: 32px; font-family: 'Playfair Display', serif;">Calculate Custom Requirements</h2>
+                        
+                        <div class="range-slider-wrap">
+                            <div class="range-label">
+                                <span>Users</span>
+                                <span id="users-count">10 Users</span>
+                            </div>
+                            <input type="range" id="user-slider" class="range-slider" min="5" max="300" value="10">
+                        </div>
+                        
+                        <div class="range-slider-wrap">
+                            <div class="range-label">
+                                <span>Storage</span>
+                                <span id="storage-count">50 GB</span>
+                            </div>
+                            <input type="range" id="storage-slider" class="range-slider" min="10" max="1000" value="50">
+                        </div>
+                    </div>
+                    
+                    <div class="calc-results">
+                        <h3>Estimated Subscription</h3>
+                        <div class="calc-price" id="calc-result-price">$105</div>
+                        <p style="color: var(--text); font-size: 14px; margin-bottom: 25px;">Adjust the toggles above to estimate base pricing. Active modules selected may impact implementation timelines.</p>
+                        <a href="404.html" class="btn-primary">Request Custom Proposal</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    FEATURE COMPARISON TABLE
+    ==========================================-->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Feature Comparison</span>
+                <h2>Compare Plans Side by Side</h2>
+                <p>Detailed breakdown of features included in each pricing tier to help you choose the right plan.</p>
+            </div>
+            <div class="comparison-table-wrap" data-aos="fade-up">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Starter Core</th>
+                            <th>Growth Scale</th>
+                            <th>Enterprise Core</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Active Users</td>
+                            <td>Up to 5</td>
+                            <td>Up to 25</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Cloud Storage</td>
+                            <td>10 GB</td>
+                            <td>100 GB</td>
+                            <td>1 TB</td>
+                        </tr>
+                        <tr>
+                            <td>Finance Module</td>
+                            <td><i class="fa-solid fa-circle-check check"></i></td>
+                            <td><i class="fa-solid fa-circle-check check"></i></td>
+                            <td><i class="fa-solid fa-circle-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>HR & Payroll</td>
+                            <td><i class="fa-solid fa-circle-xmark cross"></i></td>
+                            <td><i class="fa-solid fa-circle-check check"></i></td>
+                            <td><i class="fa-solid fa-circle-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>CRM & Sales</td>
+                            <td><i class="fa-solid fa-circle-xmark cross"></i></td>
+                            <td><i class="fa-solid fa-circle-check check"></i></td>
+                            <td><i class="fa-solid fa-circle-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Supply Chain</td>
+                            <td><i class="fa-solid fa-circle-xmark cross"></i></td>
+                            <td><i class="fa-solid fa-circle-xmark cross"></i></td>
+                            <td><i class="fa-solid fa-circle-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>REST API Access</td>
+                            <td><i class="fa-solid fa-circle-xmark cross"></i></td>
+                            <td><i class="fa-solid fa-circle-xmark cross"></i></td>
+                            <td><i class="fa-solid fa-circle-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Custom Webhooks</td>
+                            <td><i class="fa-solid fa-circle-xmark cross"></i></td>
+                            <td><i class="fa-solid fa-circle-xmark cross"></i></td>
+                            <td><i class="fa-solid fa-circle-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>AI Forecasting</td>
+                            <td><i class="fa-solid fa-circle-xmark cross"></i></td>
+                            <td><i class="fa-solid fa-circle-xmark cross"></i></td>
+                            <td><i class="fa-solid fa-circle-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Dedicated Account Manager</td>
+                            <td><i class="fa-solid fa-circle-xmark cross"></i></td>
+                            <td><i class="fa-solid fa-circle-xmark cross"></i></td>
+                            <td><i class="fa-solid fa-circle-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Support Level</td>
+                            <td>Standard SLA</td>
+                            <td>Priority Email</td>
+                            <td>24/7 Phone & Slack</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    FAQ SECTION
+    ==========================================-->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Questions & Answers</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Get answers to common questions about our pricing, implementation, and support.</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item active" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                        <span>Is there a free trial available?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer a 14-day free trial with full access to all modules in your chosen plan. No credit card required. Our onboarding team will help you set up test data so you can evaluate the platform with your actual workflows.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="150">
+                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                        <span>Can I switch plans at any time?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. You can upgrade or downgrade your plan at any time. When upgrading, the price difference is prorated for the remaining billing period. When downgrading, the new rate applies at the next billing cycle.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                        <span>What happens to my data if I cancel?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You retain full access to export all your data for 90 days after cancellation. We provide CSV, JSON, and database dump export options. After 90 days, data is securely deleted per our data retention policy.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="250">
+                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                        <span>How long does implementation take?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Starter plans can be live in 2-3 days with self-guided setup. Growth plans typically take 1-2 weeks with our onboarding specialist. Enterprise deployments with custom integrations take 3-6 weeks with a dedicated project manager.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                        <span>Is my data secure and compliant?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes. We are SOC2 Type II certified, GDPR compliant, and ISO 27001 certified. All data is encrypted at rest (AES-256) and in transit (TLS 1.3). Each customer's data is isolated in dedicated database schemas with no cross-tenant access.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="350">
+                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                        <span>Do you offer volume discounts?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer custom pricing for organizations with 100+ users or annual commitments over $50K. Contact our sales team for a tailored proposal with volume-based discounts and flexible payment terms.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    NEW: ENTERPRISE ROI & ONBOARDING SUPPORT (Image Section)
+    ==========================================-->
+    <section style="background: var(--white); border-top: 1px solid rgba(142,68,173,0.05);">
+        <div class="container">
+            <div class="about-grid" style="align-items: center;">
+                <div class="about-images" data-aos="fade-right">
+                    <img src="assets/office.webp" class="about-main-img" alt="Modern Team Consultation Office Workspace">
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-tag">Value Proposition</span>
+                    <h2>Zero Migration Fee, Dedicated Onboarding Teams</h2>
+                    <p class="about-text">We make transition seamless. For Growth and Enterprise plans, a dedicated systems architect maps your legacy data schemas and migrates records to Stackly ERP with zero downtime guarantees.</p>
+                    
+                    <div class="feature-box">
+                        <i class="fa-solid fa-handshake" style="font-size: 24px; color: var(--primary);"></i>
+                        <div>
+                            <h4>Free Training Workshops</h4>
+                            <p>Get up to speed with 3 personalized training webinars for your department leaders, ensuring high internal user adoption.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <i class="fa-solid fa-percent" style="font-size: 24px; color: var(--primary);"></i>
+                        <div>
+                            <h4>SaaS Consolidation Savings</h4>
+                            <p>By replacing separate accounting tools, HR trackers, and CRM systems, clients report a 35% average decrease in monthly software costs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    FOOTER
+    ==========================================-->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col footer-desc">
+                <a href="index.html" class="logo">
+                    <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+                </a>
+                <p>Empowering industries worldwide with flexible, secure, and modern enterprise software. Real-time data. Accelerated results.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="modules.html">Modules</a></li>
+                    <li><a href="features.html">Features</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="404.html">Pricing</a></li>
+                    <li><a href="404.html">Customers</a></li>
+                    <li><a href="404.html">Blog</a></li>
+                    <li><a href="404.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-contact">
+                <h3>Get In Touch</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Suite 500, Tech Towers, Cybercity</p>
+                <p><i class="fa-solid fa-phone"></i> +1 (800) 555-ERPS</p>
+                <p><i class="fa-solid fa-envelope"></i> contact@stacklyerp.com</p>
+                <p><i class="fa-solid fa-clock"></i> Mon - Fri: 9 AM - 6 PM</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Stackly ERP Inc. All Rights Reserved.</p>
+            <div>
+                <a href="404.html">Privacy Policy</a>
+                <a href="404.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

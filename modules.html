@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERP Modules | Stackly ERP</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!--=========================================
+    HEADER
+    ==========================================-->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+            </a>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="modules.html" class="active">Modules</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="customers.html">Customers</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-btns">
+                <a href="login.html" class="login-icon-btn"><i class="fa-solid fa-right-to-bracket"></i></a>
+                <a href="login.html" class="login-btn">Login</a>
+            </div>
+            <div class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!--=========================================
+    MOBILE MENU
+    ==========================================-->
+    <div class="mobile-menu">
+        <div class="close-btn">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="modules.html" class="active">Modules</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="customers.html">Customers</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="mobile-login">Login</a>
+    </div>
+
+    <!--=========================================
+    HERO BANNER
+    ==========================================-->
+    <section class="hero" style="min-height: 50vh; padding: 140px 0 60px;">
+        <div class="hero-bg">
+            <img src="module.webp" alt="Enterprise Modules">
+        </div>
+        <div class="hero-glow one"></div>
+        <div class="container" style="text-align: center;">
+            <span class="hero-tag" data-aos="fade-down">Flexible Architecture</span>
+            <h1 data-aos="fade-up" style="font-size: 52px; color: #ffffff; margin-bottom: 20px; font-weight: 800; text-shadow: 0 2px 10px rgba(0,0,0,0.7);">Enterprise-Grade Core Modules</h1>
+            <p data-aos="fade-up" style="font-size: 18px; color: #000000; max-width: 800px; margin: 0 auto; font-weight: 500;">Select and activate only what your organization needs. Our modules share a centralized schema, ensuring zero-configuration connections. Scale seamlessly across departments with standard compliance.</p>
+        </div>
+    </section>
+
+    <!--=========================================
+    INTERACTIVE MODULES TABS
+    ==========================================-->
+    <section>
+        <div class="container">
+            <div class="modules-tabs" data-aos="fade-up">
+                <span class="tab-btn active" data-tab="finance">Finance & Accounting</span>
+                <span class="tab-btn" data-tab="hr">HR & Payroll</span>
+                <span class="tab-btn" data-tab="supply">Supply Chain</span>
+                <span class="tab-btn" data-tab="crm">CRM & Sales</span>
+            </div>
+            
+            <div class="module-detail">
+                <!-- Preloaded with Finance content matching index.js WebP configuration -->
+                <div class="module-desc" data-aos="fade-right">
+                    <h3>Financial Management & General Ledger</h3>
+                    <p>PurpERP Finance automates accounting processes, tracks expenditures, manages cash flow, and handles tax computations. Gain real-time financial visibility with standard auditing compliance tools. Fully integrated with international reporting standards and real-time bank reconciliation APIs.</p>
+                    <div class="module-features-list">
+                        <div class="module-feat">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Ledger Control</span>
+                        </div>
+                        <div class="module-feat">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Automated Billing & Invoicing</span>
+                        </div>
+                        <div class="module-feat">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Tax Automation & Local Compliance</span>
+                        </div>
+                        <div class="module-feat">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Multi-Currency Transactions Support</span>
+                        </div>
+                        <div class="module-feat">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Real-Time Balance Sheet Generation</span>
+                        </div>
+                        <div class="module-feat">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Tamper-Proof Audit Trial Logs</span>
+                        </div>
+                        <div class="module-feat">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Expense Tracking & Approvals</span>
+                        </div>
+                        <div class="module-feat">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Cash Flow Forecasting</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="module-img" data-aos="fade-left">
+                    <img src="assets/features.webp" alt="Financial Management Dashboard">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    MODULE INTEGRATION LAYER
+    ==========================================-->
+    <section style="background: rgba(142, 68, 173, 0.03);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Integration Layer</span>
+                <h2>How Our Modules Work Together</h2>
+                <p>Every module shares a unified data schema, enabling real-time cross-department operations without middleware.</p>
+            </div>
+            <div class="about-grid" style="align-items: center;">
+                <div class="about-content" data-aos="fade-right">
+                    <h3 style="font-size: 28px; margin-bottom: 20px;">Unified Data Core Architecture</h3>
+                    <p class="about-text">Unlike traditional ERP suites that require expensive integration layers between modules, Stackly ERP uses a shared memory-core database. When a sales order is placed, the finance module automatically generates an invoice, the supply chain module adjusts inventory forecasts, and the HR module can trigger fulfillment team scheduling — all within 40 milliseconds.</p>
+                    
+                    <div class="feature-box">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>Automatic Cross-Module Triggers</h4>
+                            <p>Define custom event triggers that fire when data changes in any module, enabling automated multi-step workflows.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>Shared Reporting Dashboard</h4>
+                            <p>View consolidated reports that pull data from all active modules, giving executives a single source of truth.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>Role-Based Access Control</h4>
+                            <p>Granular permissions let admins control which modules and data fields each user can access across the organization.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-images" data-aos="fade-left">
+                    <div class="about-glow"></div>
+                    <img src="assets/server.webp" class="about-main-img" alt="Unified Database Architecture Diagram">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    INDUSTRY USE CASES
+    ==========================================-->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Use Cases</span>
+                <h2>Modules in Action Across Industries</h2>
+                <p>See how different sectors leverage our modular architecture to solve real-world operational challenges.</p>
+            </div>
+            <div class="usecase-grid">
+                <div class="usecase-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="usecase-card-img">
+                        <img src="assets/modules.webp" alt="Warehouse Management Operations">
+                    </div>
+                    <div class="usecase-card-body">
+                        <span class="story-tag">Logistics</span>
+                        <h4>Multi-Warehouse Inventory Sync</h4>
+                        <p>A global freight company unified 8 warehouses across 3 continents using our Supply Chain module, reducing stock discrepancies by 95% and automating purchase orders.</p>
+                    </div>
+                </div>
+                <div class="usecase-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="usecase-card-img">
+                        <img src="assets/about.webp" alt="HR Team Collaboration">
+                    </div>
+                    <div class="usecase-card-body">
+                        <span class="story-tag">Healthcare</span>
+                        <h4>Compliance-Ready HR Management</h4>
+                        <p>A hospital network with 12,000 employees automated shift scheduling, payroll compliance, and credential tracking — cutting HR admin time by 60%.</p>
+                    </div>
+                </div>
+                <div class="usecase-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="usecase-card-img">
+                        <img src="assets/features.webp" alt="Financial Analytics Dashboard">
+                    </div>
+                    <div class="usecase-card-body">
+                        <span class="story-tag">Finance</span>
+                        <h4>Real-Time Multi-Currency Accounting</h4>
+                        <p>An international trading firm consolidated 14 currency ledgers into one dashboard, eliminating manual conversion errors and reducing audit preparation from days to hours.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    MODULE TESTIMONIALS
+    ==========================================-->
+    <section style="background: var(--white); border-top: 1px solid rgba(142,68,173,0.05);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Client Feedback</span>
+                <h2>Modules That Deliver Results</h2>
+                <p>Hear from teams who transformed their workflows with our modular approach.</p>
+            </div>
+            <div class="mini-testimonials">
+                <div class="mini-testimonial" data-aos="fade-right">
+                    <div class="mini-avatar"><i class="fa-solid fa-user"></i></div>
+                    <div>
+                        <p class="mini-text">"The Finance module alone paid for itself in the first month. Automated reconciliation saved our accounting team 40 hours per week."</p>
+                        <div class="mini-name">Linda Kowalski</div>
+                        <div class="mini-role">Director of Finance, Apex Manufacturing</div>
+                    </div>
+                </div>
+                <div class="mini-testimonial" data-aos="fade-left">
+                    <div class="mini-avatar"><i class="fa-solid fa-user"></i></div>
+                    <div>
+                        <p class="mini-text">"Switching to Stackly HR module reduced our onboarding time from 3 weeks to 4 days. The self-service portal is a game-changer."</p>
+                        <div class="mini-name">Carlos Mendez</div>
+                        <div class="mini-role">HR Manager, SwiftLogistics International</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    MODULE STATISTICS / FOOTER SECTION
+    ==========================================-->
+    <section style="background: var(--white); border-top: 1px solid rgba(142,68,173,0.05);">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images" data-aos="fade-right">
+                    <img src="assets/modules.webp" class="about-main-img" alt="Interconnected Database Modules">
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-tag">Unification Layer</span>
+                    <h2>Zero Middleware, Real-Time Direct Database Integrations</h2>
+                    <p class="about-text">Traditional ERPs require expensive middle-ware tools or APIs to connect inventory to accounting. Stackly ERP handles sync operations inside our high-performance memory core, preventing record discrepancies and delay cycles.</p>
+                    
+                    <div class="feature-box">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>Instant Syncing Across Sites</h4>
+                            <p>Global warehouse updates reflect on finance ledgers within 40 milliseconds, helping remote controllers audit accurately and deploy resources dynamically.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-box">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>Granular User Permission Control</h4>
+                            <p>Define precise read/write limits for specific dashboard widgets, tables, and departments in our centralized system console, keeping company records confidential.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    FOOTER
+    ==========================================-->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col footer-desc">
+                <a href="index.html" class="logo">
+                    <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+                </a>
+                <p>Empowering industries worldwide with flexible, secure, and modern enterprise software. Real-time data. Accelerated results.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="modules.html">Modules</a></li>
+                    <li><a href="features.html">Features</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="404.html">Pricing</a></li>
+                    <li><a href="404.html">Customers</a></li>
+                    <li><a href="404.html">Blog</a></li>
+                    <li><a href="404.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-contact">
+                <h3>Get In Touch</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Suite 500, Tech Towers, Cybercity</p>
+                <p><i class="fa-solid fa-phone"></i> +1 (800) 555-ERPS</p>
+                <p><i class="fa-solid fa-envelope"></i> contact@stacklyerp.com</p>
+                <p><i class="fa-solid fa-clock"></i> Mon - Fri: 9 AM - 6 PM</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Stackly ERP Inc. All Rights Reserved.</p>
+            <div>
+                <a href="404.html">Privacy Policy</a>
+                <a href="404.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

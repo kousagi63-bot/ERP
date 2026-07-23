@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Insights Blog | Stackly ERP</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!--=========================================
+    HEADER
+    ==========================================-->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+            </a>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="modules.html">Modules</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="customers.html">Customers</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-btns">
+                <a href="login.html" class="login-icon-btn"><i class="fa-solid fa-right-to-bracket"></i></a>
+                <a href="login.html" class="login-btn">Login</a>
+            </div>
+            <div class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!--=========================================
+    MOBILE MENU
+    ==========================================-->
+    <div class="mobile-menu">
+        <div class="close-btn">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="modules.html">Modules</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="customers.html">Customers</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="mobile-login">Login</a>
+    </div>
+
+    <!--=========================================
+    HERO BANNER
+    ==========================================-->
+    <section class="hero" style="min-height: 50vh; padding: 140px 0 60px;">
+        <div class="hero-bg">
+            <video autoplay muted loop playsinline>
+                <source src="blog.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-glow one"></div>
+        <div class="container" style="text-align: center;">
+            <span class="hero-tag" data-aos="fade-down">Enterprise Insights</span>
+            <h1 data-aos="fade-up" style="font-size: 52px; color: var(--white); margin-bottom: 20px;">The Stackly ERP Blog</h1>
+            <p data-aos="fade-up" style="font-size: 18px; color: rgba(255,255,255,0.8); max-width: 800px; margin: 0 auto;">Read expert articles detailing database migrations, security compliance protocols, and cloud scaling strategies.</p>
+        </div>
+    </section>
+
+    <!--=========================================
+    BLOG GRID
+    ==========================================-->
+    <section>
+        <div class="container">
+            <div class="blog-categories" data-aos="fade-up">
+                <button class="blog-cat-btn active">All Posts</button>
+                <button class="blog-cat-btn">Tech Strategy</button>
+                <button class="blog-cat-btn">Integrations</button>
+                <button class="blog-cat-btn">Security</button>
+                <button class="blog-cat-btn">AI & Analytics</button>
+                <button class="blog-cat-btn">Industry News</button>
+            </div>
+            <div class="blog-grid">
+                <!-- Post 1 -->
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="100">
+                    <div style="height: 200px; overflow: hidden; position: relative;">
+                        <img src="assets/blog1.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="Digital Transformation Analytics">
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-date">July 15, 2026 • Tech Strategy</div>
+                        <h3>Digital Transformation: Best Practices for 2026 ERP Migrations</h3>
+                        <p>Planning to migrate your department ledgers to the cloud this year? Read our structured playbook to prevent database downtime, clean duplicate records, and secure client data tables during migration phases.</p>
+                        <a href="404.html" class="read-more">Read Article</a>
+                    </div>
+                </div>
+                
+                <!-- Post 2 -->
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="200">
+                    <div style="height: 200px; overflow: hidden; position: relative;">
+                        <img src="assets/blog2.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="Database Networking Cables">
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-date">July 02, 2026 • Integrations</div>
+                        <h3>Unifying Logistics and Finance: Eliminating Reconciliation Middleware</h3>
+                        <p>Discover how direct memory ledger syncing saves logistics companies hours of data validation, eliminating expensive middle-ware programs and sync delays between warehouse hubs and corporate controllers.</p>
+                        <a href="404.html" class="read-more">Read Article</a>
+                    </div>
+                </div>
+                
+                <!-- Post 3 -->
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="300">
+                    <div style="height: 200px; overflow: hidden; position: relative;">
+                        <img src="assets/blog3.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="Information Technology Security Desk">
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-date">June 24, 2026 • Security</div>
+                        <h3>Security Auditing: Transitioning to Zero Trust Enterprise Schemas</h3>
+                        <p>How global industries structure tenant database isolation models and deploy multi-factor SSO configurations to satisfy SOC2 compliance standards while maintaining database read performance.</p>
+                        <a href="404.html" class="read-more">Read Article</a>
+                    </div>
+                </div>
+                
+                <!-- Post 4 -->
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="400">
+                    <div style="height: 200px; overflow: hidden; position: relative;">
+                        <img src="assets/hero.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="Cloud Infrastructure Dashboard">
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-date">June 10, 2026 • AI & Analytics</div>
+                        <h3>Leveraging Machine Learning for Demand Forecasting in ERP Systems</h3>
+                        <p>Explore how modern ERP platforms are integrating ML algorithms to predict inventory demand, optimize procurement schedules, and reduce stockout incidents across global supply chains.</p>
+                        <a href="404.html" class="read-more">Read Article</a>
+                    </div>
+                </div>
+                
+                <!-- Post 5 -->
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="500">
+                    <div style="height: 200px; overflow: hidden; position: relative;">
+                        <img src="assets/server.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="Server Infrastructure">
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-date">May 28, 2026 • Industry News</div>
+                        <h3>The Future of Cloud ERP: Trends Shaping Enterprise Software in 2027</h3>
+                        <p>From AI-driven automation to edge computing integration, discover the key trends that will define the next generation of enterprise resource planning platforms.</p>
+                        <a href="404.html" class="read-more">Read Article</a>
+                    </div>
+                </div>
+                
+                <!-- Post 6 -->
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="600">
+                    <div style="height: 200px; overflow: hidden; position: relative;">
+                        <img src="assets/office.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="Office Collaboration">
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-date">May 15, 2026 • Tech Strategy</div>
+                        <h3>Migrating from Legacy ERP: A Step-by-Step Enterprise Playbook</h3>
+                        <p>A comprehensive guide to planning, executing, and validating your migration from on-premise ERP systems to modern cloud-native platforms without operational disruption.</p>
+                        <a href="404.html" class="read-more">Read Article</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    NEWSLETTER SECTION
+    ==========================================-->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-box" data-aos="fade-up">
+                <div class="hero-glow one" style="top: -150px; right: -150px;"></div>
+                <div class="newsletter-text">
+                    <h2>Stay Updated with Enterprise Insights</h2>
+                    <p>Get the latest articles, case studies, and product updates delivered to your inbox. Join 8,500+ enterprise leaders who read our weekly newsletter.</p>
+                </div>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); var email = this.querySelector('input').value.trim(); if(!email){ alert('Please fill in the details.'); return; } window.location.href='404.html';">
+                    <input type="email" placeholder="Enter your work email">
+                    <button type="submit" class="btn-primary" style="white-space: nowrap;">Subscribe Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    FOOTER
+    ==========================================-->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col footer-desc">
+                <a href="index.html" class="logo">
+                    <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+                </a>
+                <p>Empowering industries worldwide with flexible, secure, and modern enterprise software. Real-time data. Accelerated results.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="modules.html">Modules</a></li>
+                    <li><a href="features.html">Features</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="404.html">Pricing</a></li>
+                    <li><a href="404.html">Customers</a></li>
+                    <li><a href="404.html">Blog</a></li>
+                    <li><a href="404.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-contact">
+                <h3>Get In Touch</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Suite 500, Tech Towers, Cybercity</p>
+                <p><i class="fa-solid fa-phone"></i> +1 (800) 555-ERPS</p>
+                <p><i class="fa-solid fa-envelope"></i> contact@stacklyerp.com</p>
+                <p><i class="fa-solid fa-clock"></i> Mon - Fri: 9 AM - 6 PM</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Stackly ERP Inc. All Rights Reserved.</p>
+            <div>
+                <a href="404.html">Privacy Policy</a>
+                <a href="404.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

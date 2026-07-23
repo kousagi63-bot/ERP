@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Success | Stackly ERP</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!--=========================================
+    HEADER
+    ==========================================-->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+            </a>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="modules.html">Modules</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="customers.html" class="active">Customers</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-btns">
+                <a href="login.html" class="login-icon-btn"><i class="fa-solid fa-right-to-bracket"></i></a>
+                <a href="login.html" class="login-btn">Login</a>
+            </div>
+            <div class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!--=========================================
+    MOBILE MENU
+    ==========================================-->
+    <div class="mobile-menu">
+        <div class="close-btn">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="modules.html">Modules</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="customers.html" class="active">Customers</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="mobile-login">Login</a>
+    </div>
+
+    <!--=========================================
+    HERO BANNER
+    ==========================================-->
+    <section class="hero" style="min-height: 50vh; padding: 140px 0 60px;">
+        <div class="hero-bg">
+            <video autoplay muted loop playsinline>
+                <source src="customer.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-glow one"></div>
+        <div class="container" style="text-align: center;">
+            <span class="hero-tag" data-aos="fade-down">Client Success</span>
+            <h1 data-aos="fade-up" style="font-size: 52px; color: var(--white); margin-bottom: 20px;">Driving Measurable Growth Worldwide</h1>
+            <p data-aos="fade-up" style="font-size: 18px; color: rgba(255,255,255,0.8); max-width: 800px; margin: 0 auto;">Read how corporate clients optimize supply chain paths, lower operational overhead, and accelerate transactions using our platform.</p>
+        </div>
+    </section>
+
+    <!--=========================================
+    STATISTICS BLOCKS
+    ==========================================-->
+    <section>
+        <div class="container">
+            <div class="stats-grid" data-aos="fade-up">
+                <div class="stat-card">
+                    <div class="stat-num">94%</div>
+                    <div class="stat-lbl">Operational Efficiency</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">+28.5%</div>
+                    <div class="stat-lbl">Average ROI Growth</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">1.2M+</div>
+                    <div class="stat-lbl">Connected Shipments</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">8,415</div>
+                    <div class="stat-lbl">Global Active Nodes</div>
+                </div>
+            </div>
+            
+            <div class="section-header">
+                <span class="section-tag">Case Studies</span>
+                <h2>Real Results From Real Companies</h2>
+                <p>Learn how modern leaders align operational sectors using Stackly ERP modules.</p>
+            </div>
+            
+            <div class="stories-grid">
+                <!-- Case 1 -->
+                <div class="story-card" data-aos="fade-right">
+                    <div class="story-img" style="height: 250px; overflow: hidden; position: relative;">
+                        <img src="assets/modules.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="Logistics Warehouse Operations">
+                    </div>
+                    <div class="story-content">
+                        <span class="story-tag">Logistics & Supply</span>
+                        <h3>How Global Logistics Inc. Reduced Freight Overhead by 22%</h3>
+                        <p class="story-quote">"Implementing Stackly Supply Chain and Finance modules enabled us to audit warehouse metrics and route ordering schedules automatically, cutting redundant cargo allocations and keeping shipments on time."</p>
+                        <div class="story-author">
+                            <div class="author-avatar"><i class="fa-solid fa-user"></i></div>
+                            <div class="author-info">
+                                <h4>Arthur Pendelton</h4>
+                                <p>VP of Logistics, Global Logistics Inc.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Case 2 -->
+                <div class="story-card" data-aos="fade-left">
+                    <div class="story-img" style="height: 250px; overflow: hidden; position: relative;">
+                        <img src="assets/about.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="Financial Meeting Collaboration">
+                    </div>
+                    <div class="story-content">
+                        <span class="story-tag">Retail Commerce</span>
+                        <h3>Accelerating Ledger Audits by 4x at Apex Retail Hub</h3>
+                        <p class="story-quote">"By syncing point-of-sale data with our central accounting ledger in real-time, our finance team eliminated manual validation, reducing month-end closing timelines from weeks to days."</p>
+                        <div class="story-author">
+                            <div class="author-avatar"><i class="fa-solid fa-user"></i></div>
+                            <div class="author-info">
+                                <h4>Sophia Rodriguez</h4>
+                                <p>Chief Financial Officer, Apex Retail Hub</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case 3 -->
+                <div class="story-card" data-aos="fade-right">
+                    <div class="story-img" style="height: 250px; overflow: hidden; position: relative;">
+                        <img src="assets/features.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="Manufacturing Floor Operations">
+                    </div>
+                    <div class="story-content">
+                        <span class="story-tag">Manufacturing</span>
+                        <h3>Streamlining Production Scheduling at Vertex Industries</h3>
+                        <p class="story-quote">"With Stackly's Supply Chain and HR modules working in sync, we automated shift scheduling based on real-time production demands, reducing idle labor costs by 18% in the first quarter."</p>
+                        <div class="story-author">
+                            <div class="author-avatar"><i class="fa-solid fa-user"></i></div>
+                            <div class="author-info">
+                                <h4>Hannah Okafor</h4>
+                                <p>Operations Director, Vertex Industries</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Case 4 -->
+                <div class="story-card" data-aos="fade-left">
+                    <div class="story-img" style="height: 250px; overflow: hidden; position: relative;">
+                        <img src="assets/about2.webp" style="width: 100%; height: 100%; object-fit: cover;" alt="Healthcare Administration">
+                    </div>
+                    <div class="story-content">
+                        <span class="story-tag">Healthcare</span>
+                        <h3>Centralizing Patient Billing at MedFirst Network</h3>
+                        <p class="story-quote">"Stackly Finance automated our multi-department billing reconciliation. Claims processing went from 14 days to 3 days, and our billing error rate dropped to near zero."</p>
+                        <div class="story-author">
+                            <div class="author-avatar"><i class="fa-solid fa-user"></i></div>
+                            <div class="author-info">
+                                <h4>Dr. Samuel Osei</h4>
+                                <p>CFO, MedFirst Healthcare Network</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    NETWORK VISUAL MAP SECTION
+    ==========================================-->
+    <section style="background: var(--white); border-top: 1px solid rgba(142,68,173,0.05);">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images" data-aos="fade-right">
+                    <img src="assets/customers.webp" class="about-main-img" alt="Global Supply Chain Map">
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-tag">Global Connections</span>
+                    <h2>A Scalable Network to Monitor Global Assets</h2>
+                    <p class="about-text">Whether you manage 2 local warehouses or a complex supply chain network across 5 continents, Stackly ERP syncs data streams instantly. Avoid delays, inventory misallocation, and manual ledger checks. Unify operations with predictive analytics.</p>
+                    <a href="404.html" class="btn-primary">Connect Your Enterprise</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    INDUSTRIES SERVED
+    ==========================================-->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Industries</span>
+                <h2>Serving Diverse Business Sectors</h2>
+                <p>Our platform adapts to the unique operational demands of various industries worldwide.</p>
+            </div>
+            <div class="industry-grid">
+                <div class="industry-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="industry-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h4>Supply Chain & Logistics</h4>
+                    <p>Route optimization, warehouse management, and real-time shipment tracking across global networks.</p>
+                </div>
+                <div class="industry-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="industry-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                    <h4>Retail & E-Commerce</h4>
+                    <p>Inventory syncing, POS integration, and automated replenishment for omnichannel retail operations.</p>
+                </div>
+                <div class="industry-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="industry-icon"><i class="fa-solid fa-industry"></i></div>
+                    <h4>Manufacturing</h4>
+                    <p>Production scheduling, BOM management, and quality control tracking across multiple facilities.</p>
+                </div>
+                <div class="industry-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="industry-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h4>Healthcare</h4>
+                    <p>Patient billing, supply procurement, and compliance reporting with HIPAA-aligned workflows.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    CTA SECTION
+    ==========================================-->
+    <section class="cta-section">
+        <div class="hero-glow one" style="top: -200px; right: -200px;"></div>
+        <div class="hero-glow two" style="bottom: -200px; left: -200px;"></div>
+        <div class="container cta-content">
+            <h2 data-aos="fade-up">Ready to Join Our Success Stories?</h2>
+            <p data-aos="fade-up" data-aos-delay="100">Schedule a personalized demo and see how Stackly ERP can transform your operations. Our specialists will map your current workflows and show you the platform in action.</p>
+            <div class="cta-buttons" data-aos="fade-up" data-aos-delay="200">
+                <a href="404.html" class="btn-primary">Schedule Your Demo</a>
+                <a href="404.html" class="btn-outline">Explore Pricing</a>
+            </div>
+        </div>
+    </section>
+
+    <!--=========================================
+    FOOTER
+    ==========================================-->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col footer-desc">
+                <a href="index.html" class="logo">
+                    <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+                </a>
+                <p>Empowering industries worldwide with flexible, secure, and modern enterprise software. Real-time data. Accelerated results.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="modules.html">Modules</a></li>
+                    <li><a href="features.html">Features</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="404.html">Pricing</a></li>
+                    <li><a href="404.html">Customers</a></li>
+                    <li><a href="404.html">Blog</a></li>
+                    <li><a href="404.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-contact">
+                <h3>Get In Touch</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Suite 500, Tech Towers, Cybercity</p>
+                <p><i class="fa-solid fa-phone"></i> +1 (800) 555-ERPS</p>
+                <p><i class="fa-solid fa-envelope"></i> contact@stacklyerp.com</p>
+                <p><i class="fa-solid fa-clock"></i> Mon - Fri: 9 AM - 6 PM</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Stackly ERP Inc. All Rights Reserved.</p>
+            <div>
+                <a href="404.html">Privacy Policy</a>
+                <a href="404.html">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
