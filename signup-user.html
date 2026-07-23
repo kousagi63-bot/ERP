@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Sign Up | Stackly ERP</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body style="background: #0b0214;">
+
+    <section class="login-section">
+        <a href="index.html" style="position: absolute; top: 20px; left: 20px; color: var(--white); text-decoration: none; font-size: 16px; font-weight: 600; display: flex; align-items: center; gap: 8px; z-index: 10; background: rgba(255,255,255,0.1); padding: 10px 20px; border-radius: 50px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); transition: all 0.3s ease;" onmouseover="this.style.background='rgba(255,255,255,0.2)'" onmouseout="this.style.background='rgba(255,255,255,0.1)'">
+            <i class="fa-solid fa-arrow-left"></i> Back to Home
+        </a>
+        <div class="login-bg" style="background: url('assets/login_bg.webp') no-repeat center center/cover;"></div>
+        
+        <div class="login-wrapper" data-aos="zoom-in">
+            <div style="display: flex; justify-content: center; margin-bottom: 30px;">
+                <a href="index.html" class="logo">
+                    <img src="logo.webp" alt="Stackly ERP Logo" class="logo-icon">
+                </a>
+            </div>
+            
+            <div class="login-box login-form-panel active" style="display: block;">
+                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background: rgba(39, 174, 96, 0.2); display: flex; align-items: center; justify-content: center;">
+                        <i class="fa-solid fa-user-plus" style="color: #27ae60; font-size: 18px;"></i>
+                    </div>
+                    <h2 style="text-align: left; margin-bottom: 0; font-size: 26px;">Create Account</h2>
+                </div>
+                <p class="login-subtitle">Register for a new user portal account</p>
+                
+                <form id="user-signup-form">
+                    <div class="form-group">
+                        <label for="signup-name">Full Name</label>
+                        <input type="text" id="signup-name" class="form-control" placeholder="John Doe" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-email">Work Email</label>
+                        <input type="email" id="signup-email" class="form-control" placeholder="john@company.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-company">Company Name</label>
+                        <input type="text" id="signup-company" class="form-control" placeholder="Acme Corp" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" class="form-control" placeholder="Min 8 characters" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-confirm">Confirm Password</label>
+                        <input type="password" id="signup-confirm" class="form-control" placeholder="Re-enter password" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="border: none; background: linear-gradient(135deg, #27ae60, #2ecc71);">
+                        <i class="fa-solid fa-user-plus"></i> Create User Account
+                    </button>
+                </form>
+                
+                <p class="login-footer-text">Already have an account? <a href="login.html" style="color: #ffffff; font-weight: 700;">Sign In</a></p>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="index.js"></script>
+    <script>
+        const userSignupForm = document.getElementById("user-signup-form");
+        if (userSignupForm) {
+            userSignupForm.addEventListener("submit", (e) => {
+                e.preventDefault();
+                const name = document.getElementById("signup-name").value.trim();
+                const email = document.getElementById("signup-email").value.trim();
+                const company = document.getElementById("signup-company").value.trim();
+                const password = document.getElementById("signup-password").value.trim();
+                const confirm = document.getElementById("signup-confirm").value.trim();
+                const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                if (!name || !email || !company || !password || !confirm) { alert("Please fill in all the details."); return; }
+                if (!emailPattern.test(email)) { alert("Please enter a valid email address."); return; }
+                if (password.length < 8) { alert("Password must be at least 8 characters long."); return; }
+                if (password !== confirm) { alert("Passwords do not match."); return; }
+
+                alert("Account created successfully!");
+                userSignupForm.reset();
+                setTimeout(() => { window.location.href = "404.html"; }, 1000);
+            });
+        }
+    </script>
+</body>
+</html>

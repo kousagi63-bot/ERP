@@ -740,6 +740,11 @@ ABOUT US PAGE / SECTION
     margin-top: 50px;
 }
 
+.capabilities-grid {
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+}
+
 .team-card {
     background: var(--white);
     border-radius: 20px;
@@ -4077,8 +4082,12 @@ RESPONSIVE MEDIA QUERIES
         grid-template-columns: 1fr;
         gap: 40px;
     }
+
+    .calculator-section {
+        padding: 40px 30px;
+    }
     
-    .team-grid {
+    .team-grid, .capabilities-grid {
         grid-template-columns: repeat(2, 1fr);
     }
     
@@ -4145,8 +4154,9 @@ RESPONSIVE MEDIA QUERIES
     
     .timeline-item {
         width: 100%;
+        left: 0 !important;
         padding-left: 45px;
-        padding-right: 0;
+        padding-right: 10px;
         text-align: left !important;
     }
     
@@ -4169,7 +4179,7 @@ RESPONSIVE MEDIA QUERIES
         font-size: 36px;
     }
     
-    .features-grid, .pricing-grid, .blog-grid, .team-grid, .footer-grid {
+    .features-grid, .pricing-grid, .blog-grid, .team-grid, .capabilities-grid, .footer-grid {
         grid-template-columns: 1fr;
     }
     
@@ -4187,6 +4197,53 @@ RESPONSIVE MEDIA QUERIES
     
     .pricing-card.popular:hover {
         transform: translateY(-8px);
+    }
+
+    .calculator-section {
+        padding: 30px 20px;
+        margin-top: 40px;
+    }
+
+    .calc-grid {
+        gap: 30px;
+    }
+
+    .comparison-table-wrap {
+        margin-top: 40px;
+        border-radius: 16px;
+    }
+
+    .comparison-table {
+        min-width: auto;
+        font-size: 13px;
+    }
+
+    .comparison-table thead th {
+        padding: 14px 12px;
+        font-size: 13px;
+    }
+
+    .comparison-table td {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .calc-results {
+        padding: 25px 20px;
+    }
+
+    .calc-results .btn-primary {
+        width: 100%;
+        display: block;
+        text-align: center;
+    }
+
+    .calc-price {
+        font-size: 32px;
+    }
+
+    .calc-inputs h2 {
+        font-size: 24px;
     }
     
     .login-role-selector {
