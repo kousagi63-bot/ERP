@@ -4167,6 +4167,19 @@ RESPONSIVE MEDIA QUERIES
     
     .stats-grid {
         grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .stat-card {
+        padding: 20px 15px;
+    }
+
+    .stat-num {
+        font-size: 32px;
+    }
+
+    .stat-lbl {
+        font-size: 13px;
     }
     
     .stories-grid {
@@ -4179,7 +4192,7 @@ RESPONSIVE MEDIA QUERIES
         font-size: 36px;
     }
     
-    .features-grid, .pricing-grid, .blog-grid, .team-grid, .capabilities-grid, .footer-grid {
+    .features-grid, .pricing-grid, .blog-grid, .team-grid, .capabilities-grid, .footer-grid, .stats-grid {
         grid-template-columns: 1fr;
     }
     
